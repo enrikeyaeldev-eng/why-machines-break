@@ -64,6 +64,7 @@ export class Stage {
   private continuous = new Set<string>();
   private aliveUntil = 0;
   private raf = 0;
+  private inFrame = false;
   private last = 0;
   private t = 0;
   private disposed = false;
@@ -256,7 +257,9 @@ export class Stage {
   invalidate(ms = 0): void {
     if (this.disposed || !this.r) return;
     this.aliveUntil = Math.max(this.aliveUntil, performance.now() + ms);
-    if (!this.raf) this.raf = requestAnimationFrame(this.loop);
+    // Inside a frame the loop decides itself whether to schedule the next one;
+    // scheduling here too would start a second, parallel loop.
+    if (!this.raf && !this.inFrame) this.raf = requestAnimationFrame(this.loop);
   }
 
   /** Keep rendering every frame while any key is on. */
@@ -282,34 +285,45 @@ export class Stage {
     this.last = now;
     const dt = real * this.timeScale;
     this.t += dt;
-    this.frameFns.forEach((fn) => fn(dt, this.t));
-    if (this.shift !== this.shiftTo) {
-      const k = Math.min(1, real * 9);
-      this.shift += (this.shiftTo - this.shift) * k;
-      if (Math.abs(this.shift - this.shiftTo) < 0.5) this.shift = this.shiftTo;
-      this.applyOffset();
-      this.aliveUntil = Math.max(this.aliveUntil, now + 60);
+    this.inFrame = true;
+    try {
+      this.frameFns.forEach((fn) => {
+        try {
+          fn(dt, this.t);
+        } catch (e) {
+          console.error(e);
+        }
+      });
+      if (this.shift !== this.shiftTo) {
+        const k = Math.min(1, real * 9);
+        this.shift += (this.shiftTo - this.shift) * k;
+        if (Math.abs(this.shift - this.shiftTo) < 0.5) this.shift = this.shiftTo;
+        this.applyOffset();
+        this.aliveUntil = Math.max(this.aliveUntil, now + 60);
+      }
+      if (this.camAnim) {
+        const a = this.camAnim;
+        a.t = Math.min(1, a.t + real / 0.45);
+        const k = 1 - Math.pow(1 - a.t, 3);
+        this.camera.position.lerpVectors(a.from, a.to, k);
+        if (this.controls) this.controls.target.lerpVectors(a.tf, a.tt, k);
+        else this.camera.lookAt(tmpV.lerpVectors(a.tf, a.tt, k));
+        if (a.t >= 1) this.camAnim = null;
+      }
+      let moving = false;
+      if (this.controls) moving = this.controls.update();
+      this.r.render(this.scene, this.camera);
+      this.updateLabels();
+      if (real > 1 / 32) this.slow++;
+      else this.slow = Math.max(0, this.slow - 2);
+      if (this.slow > 50) {
+        this.slow = 0;
+        if (degrade()) this.resize();
+      }
+      if (moving || this.camAnim) this.aliveUntil = Math.max(this.aliveUntil, now + 80);
+    } finally {
+      this.inFrame = false;
     }
-    if (this.camAnim) {
-      const a = this.camAnim;
-      a.t = Math.min(1, a.t + real / 0.45);
-      const k = 1 - Math.pow(1 - a.t, 3);
-      this.camera.position.lerpVectors(a.from, a.to, k);
-      if (this.controls) this.controls.target.lerpVectors(a.tf, a.tt, k);
-      else this.camera.lookAt(tmpV.lerpVectors(a.tf, a.tt, k));
-      if (a.t >= 1) this.camAnim = null;
-    }
-    let moving = false;
-    if (this.controls) moving = this.controls.update();
-    this.r.render(this.scene, this.camera);
-    this.updateLabels();
-    if (real > 1 / 32) this.slow++;
-    else this.slow = Math.max(0, this.slow - 2);
-    if (this.slow > 50) {
-      this.slow = 0;
-      if (degrade()) this.resize();
-    }
-    if (moving || this.camAnim) this.aliveUntil = Math.max(this.aliveUntil, now + 80);
     if (this.continuous.size > 0 || now < this.aliveUntil) this.raf = requestAnimationFrame(this.loop);
     else this.last = 0;
   };

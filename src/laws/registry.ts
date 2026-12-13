@@ -72,6 +72,12 @@ export const LAWS: LawMeta[] = [
     machine: l('Coil-over suspension', 'Suspensión con resorte'),
     fixMachine: l('Garden footbridge', 'Puente peatonal'),
     rule: 5,
+    load: {
+      content: () => import('./l4/content'),
+      play: () => import('./l4/play'),
+      fix: () => import('./l4/fix'),
+      hall: () => import('./l4/hall'),
+    },
   },
   {
     n: 5,
