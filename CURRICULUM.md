@@ -69,7 +69,7 @@ end of the story and on the Lock it in page.
 - **Play — Gear-driven winch.** A motor with limited torque drives a winch through two gears whose
   tooth counts you drag. Lift a heavy crate (it stalls until you gear down) or a light bucket as fast
   as possible. Live: rpm and torque in/out, lifting speed, power, stall warning.
-- **Fix it — The bike that can't climb.** Stuck on a 12 % hill. Bike works fine on the flat (habit: *make it fail* — test where it fails). Root cause: track gearing (52-tooth chainring, 11-tooth cog).
+- **Fix it — The bike that can't climb.** Stuck on a 12 % hill. Bike works fine on the flat (habit: *test where and how it fails*). Root cause: track gearing (52-tooth chainring, 11-tooth cog).
   Red herrings: tyre pressure, a "heavier rider" note, brakes. Fit a 28-tooth cog: up the hill, but
   top speed on the flat drops from ~54 to ~21 km/h.
 - **Machine Hall:** Two-speed gearbox (shafts, gears, selector, casing).
@@ -137,7 +137,7 @@ end of the story and on the Lock it in page.
   greased enough, and friction slowly wore the threads away until they stripped.
 - **Play — Slide & bolt lab.** *Slide:* tilt a ramp until a block breaks free; swap material pairs,
   add oil. *Bolt:* tighten with a wrench and see where the torque goes (mostly friction!), dry vs oiled.
-- **Fix it — The slow, smelly go-kart.** Engine screams, kart crawls. Habit: *divide and conquer* —
+- **Fix it — The slow, smelly go-kart.** Engine screams, kart crawls. Habit: *measure halfway to halve the search* —
   measure rpm at the engine, the belt and the axle to find where speed is lost. Root cause: slack
   belt slipping. Red herrings: dry axle bearing, spark plug, bigger engine.
 - **Machine Hall:** Ball bearing (races, balls, cage, seals).
@@ -153,8 +153,8 @@ end of the story and on the Lock it in page.
 - **Play — Hydraulic lift.** Two connected cylinders; drag their sizes, push the small piston and lift
   a car. Pressure gauge and arrows on every wall; the small piston must travel far (Law 1 again).
   Add an air bubble and feel the pedal go spongy.
-- **Fix it — The spongy brake pedal.** The pedal sinks and the car stops late. Habit: *get a fresh
-  view* — an old mechanic's question unlocks the clue (the hose was replaced last week). Root cause:
+- **Fix it — The spongy brake pedal.** The pedal sinks and the car stops late. Habit: *ask a second
+  opinion, with symptoms, not theories* — an old mechanic's question unlocks the clue (the hose was replaced last week). Root cause:
   air in the line; bleed it. Red herrings: new pads, top up fluid, bigger discs.
 - **Machine Hall:** Hydraulic bottle jack (pump, ram, check valves, release valve, reservoir).
 
@@ -170,7 +170,7 @@ end of the story and on the Lock it in page.
   watch the stand shake and peak at one speed (resonance); balance it with a counterweight; slide
   masses in and out to change how hard it is to spin up and how long it coasts.
 - **Fix it — The walking washing machine.** A brand-new machine shakes and walks across the floor
-  at full spin. Habit: *check the plug* — the transport bolts are still in. Red herrings: new dampers,
+  at full spin. Habit: *check the obvious things first* — the transport bolts are still in. Red herrings: new dampers,
   levelling the feet, a slightly unbalanced load.
 - **Machine Hall:** Flywheel and clutch (flywheel, friction disc, pressure plate, release bearing).
 
@@ -185,21 +185,34 @@ end of the story and on the Lock it in page.
 - **Play — Heat lab.** *Expand:* heat and cool a rail between two walls, pick the gap, watch it buckle
   if you guess wrong; a bimetal strip curls. *Engine:* a cut-away four-stroke you can crank by hand or
   run in slow motion — intake, squeeze, bang, blow — with temperature and pressure live.
-- **Fix it — The car that overheats in traffic.** Fine on the motorway, boils in town. Habit: *if you
-  didn't fix it, it ain't fixed* — topping up coolant seems to help on the motorway test, but the
+- **Fix it — The car that overheats in traffic.** Fine on the motorway, boils in town. Habit: *prove the
+  fix with the test that failed* — topping up coolant seems to help on the motorway test, but the
   traffic test proves it's not fixed. Root cause: the radiator fan doesn't run (blown fuse).
 - **Machine Hall:** Single-cylinder four-stroke engine (head, valves, cam, piston, rod, crank) — runs and explodes.
 
 ---
 
 ## Capstone — The car with nine complaints
-Unlocked after all nine laws. A customer's car arrives with a job card of nine complaints — one per
-law: the handbrake won't hold on a hill (1), it can't pull away uphill (2), a hot smell and poor
-economy (3), the rear sags under load (4), a rattle from a cracked bracket (5), a squeal and battery
-light (6), a spongy pedal (7), shaking at 100 km/h (8), overheating in traffic (9).
-For each: reproduce it with a test drive, decide which law explains it, inspect with the tools (heat
-camera, x-ray, measurements), change one thing, and verify. Finishing unlocks the whole car in the
-Machine Hall, where it explodes into all its systems.
+Unlocked after all nine laws. Dani (a made-up customer) has just bought a used hatchback, and it came
+with a job card of nine complaints, one per law. Dani and the car are invented; each fault is a common
+real one:
+
+| # | Complaint | Law | What is really wrong |
+|---|---|---|---|
+| 1 | Shakes at 100 km/h | 8 | The front-left wheel lost a 45 g balance weight; near 100 km/h its tug matches the rhythm the front suspension likes to shake at (resonance) |
+| 2 | Flat battery after two nights | 3 | A broken boot-light switch keeps a bulb on: 0.87 A drains the 45 Ah battery |
+| 3 | Handbrake won't hold on a hill | 1 | The cable has stretched: the lever hits its top at 11 clicks before the brakes are firm |
+| 4 | Runs hot everywhere | 9 | The thermostat is stuck shut: hot engine, cool top hose |
+| 5 | Sits low at the back | 4 | Rear springs from the lighter three-door model, 40 % softer |
+| 6 | Clunk when braking | 6 | Wheel bolts never torqued after a tyre change, so there is no clamping friction |
+| 7 | Lazy uphill, slow speedometer | 2 | Off-road tyres 12 % taller: less push at the road, and the speedometer reads low |
+| 8 | Brake pedal sinks | 7 | A rear brake hose weeps fluid, so the pressure leaks away |
+| 9 | Rattle that keeps coming back | 5 | The exhaust bracket cracks at a sharp inside corner; welding it keeps the corner |
+
+For each complaint: watch it happen in a test, pick the law that explains it, inspect parts (tap them
+on the car, with x-ray views), change one thing, and test again. A change that doesn't help is put back.
+Fixing all nine unlocks the whole car in the Machine Hall: it explodes into its systems, and each part
+says which law it obeys. The job card lists the sources for the numbers.
 
 ## Machine Hall
 Each completed law unlocks a machine you can orbit, run, explode into parts with a slider and tap part

@@ -25,5 +25,7 @@ App icons are generated from the logo with `node scripts/icons.mjs` (needs Playw
 - `src/three` – shared renderer, `Stage` (camera, render-on-demand loop, drag handles, labels), model kit
 - `src/ui` – layout shell, widgets, quiz
 - `src/views` – home, law steps (story / play / fix / lock), Machine Hall, review, settings, capstone
+- `src/capstone` – the capstone car: its parts (`anatomy.ts`), the nine complaints (`cases.ts`), the tests
+  (`scene.ts`), the job-card UI (`capstone.ts`) and the whole car for the Machine Hall (`carhall.ts`)
 - `src/laws/lN` – one folder per law: `content.ts` (story, quiz, formula), `play.ts` (sandbox),
   `fix.ts` (broken machine), `hall.ts` (explodable machine)
