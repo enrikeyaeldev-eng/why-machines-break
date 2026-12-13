@@ -40,8 +40,8 @@ const def: FixDef = {
   ),
   rule: 6,
   ruleHow: l(
-    'Keep an audit trail. Write down what you changed, what happened, and where it broke. The pattern you need is often already in the notes.',
-    'Lleva un registro. Anota qué cambiaste, qué pasó y dónde se rompió. El patrón que necesitas muchas veces ya está en las notas.',
+    'Write down what you changed, what happened, and where it broke. The pattern you need is often already in the notes.',
+    'Anota qué cambiaste, qué pasó y dónde se rompió. El patrón que necesitas muchas veces ya está en las notas.',
   ),
   system: l(
     'A motor and gearbox turn the head drum of the conveyor through a steel shaft resting on two bearings. Every turn, the belt’s pull bends the shaft one way and then back: one load cycle per turn, more than 100,000 a day.',

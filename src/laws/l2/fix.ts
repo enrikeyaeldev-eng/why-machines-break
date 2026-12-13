@@ -41,8 +41,8 @@ const def: FixDef = {
   ),
   rule: 2,
   ruleHow: l(
-    'Make it fail. The shop test-rode it on the flat and found nothing. Reproduce the failure where it happens, on the hill, before you change anything.',
-    'Hazlo fallar. En el taller la probaron en el llano y no encontraron nada. Reproduce la falla donde ocurre, en la cuesta, antes de cambiar nada.',
+    'The shop test-rode it on the flat and found nothing. Reproduce the failure where it happens, on the hill, before you change anything.',
+    'En el taller la probaron en el llano y no encontraron nada. Reproduce la falla donde ocurre, en la cuesta, antes de cambiar nada.',
   ),
   system: l(
     'Leo’s legs turn the cranks; the chainring pulls the chain; the chain turns the rear cog and wheel. One pedal turn moves the bike (front teeth ÷ rear teeth) × 2.1 m. Standing up, Leo can push about 80 N·m on the cranks for a short climb.',

@@ -120,6 +120,7 @@ export const LAWS: LawMeta[] = [
     machine: l('Hydraulic bottle jack', 'Gato hidráulico de botella'),
     fixMachine: l('Car brakes', 'Frenos de auto'),
     rule: 8,
+    load: { content: () => import('./l7/content'), play: () => import('./l7/play'), fix: () => import('./l7/fix'), hall: () => import('./l7/hall') },
   },
   {
     n: 8,

@@ -37,8 +37,8 @@ const def: FixDef = {
   ),
   rule: 5,
   ruleHow: l(
-    'Change one thing at a time. If you change four things at once you’ll never know which one mattered, or which one made it worse. Change one, test, write it down.',
-    'Cambia una sola cosa a la vez. Si cambias cuatro a la vez nunca sabrás cuál importó, ni cuál lo empeoró. Cambia una, prueba, anótalo.',
+    'If you change four things at once you’ll never know which one mattered, or which one made it worse. Change one, test, write it down.',
+    'Si cambias cuatro a la vez nunca sabrás cuál importó, ni cuál lo empeoró. Cambia una, prueba, anótalo.',
   ),
   system: l(
     'The deck boards rest on long beams that span the 4 m stream. All the weight of the people goes into bending those beams. A footbridge should sag no more than 1/250 of its span: 16 mm here.',

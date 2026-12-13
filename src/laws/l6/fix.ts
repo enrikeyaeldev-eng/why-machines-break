@@ -35,8 +35,8 @@ const def: FixDef = {
   ),
   rule: 4,
   ruleHow: l(
-    'Divide and conquer. Don’t check every part one by one. Measure the speed halfway along the drive: if it’s already too low there, the fault is upstream; if it’s right, it’s downstream. Each measurement cuts the search in half.',
-    'Divide y vencerás. No revises cada pieza una por una. Mide la velocidad a mitad de la transmisión: si ya es baja ahí, la falla está antes; si está bien, está después. Cada medición parte la búsqueda por la mitad.',
+    'Don’t check every part one by one. Measure the speed halfway along the drive: if it’s already too low there, the fault is upstream; if it’s right, it’s downstream. Each measurement cuts the search in half.',
+    'No revises cada pieza una por una. Mide la velocidad a mitad de la transmisión: si ya es baja ahí, la falla está antes; si está bien, está después. Cada medición parte la búsqueda por la mitad.',
   ),
   system: l(
     'The engine spins a small pulley. A rubber belt carries the motion to a bigger pulley that turns 1.4× slower. That pulley turns a small sprocket, and a chain drives a big sprocket on the rear axle, 3× slower again. Engine 3,600 rpm → pulley 2,571 rpm → axle 857 rpm → about 45 km/h. The belt drives only by friction: its tension squeezes it onto the pulleys.',

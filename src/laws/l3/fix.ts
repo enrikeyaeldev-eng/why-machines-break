@@ -43,8 +43,8 @@ const def: FixDef = {
   ),
   rule: 3,
   ruleHow: l(
-    'Quit thinking and look. “Old battery” is a guess. Ride it, then look at where the energy actually goes: a thermal camera shows heat, and heat is energy that went somewhere.',
-    'Deja de pensar y mira. “Batería vieja” es una suposición. Úsalo y luego mira a dónde va realmente la energía: una cámara térmica muestra el calor, y el calor es energía que fue a algún lado.',
+    '“Old battery” is a guess. Ride it, then look at where the energy actually goes: a thermal camera shows heat, and heat is energy that went somewhere.',
+    '“Batería vieja” es una suposición. Úsalo y luego mira a dónde va realmente la energía: una cámara térmica muestra el calor, y el calor es energía que fue a algún lado.',
   ),
   system: l(
     'The battery stores energy (Wh). The motor turns it into motion, which is spent pushing air and flexing the tyres, and, if anything rubs, heating parts. A healthy scooter uses about 10 Wh per km at 25 km/h, so a 290 Wh battery should go about 29 km.',
