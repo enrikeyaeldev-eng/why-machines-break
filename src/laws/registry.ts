@@ -56,6 +56,12 @@ export const LAWS: LawMeta[] = [
     machine: l('Disc brake', 'Freno de disco'),
     fixMachine: l('E-scooter', 'Patinete eléctrico'),
     rule: 3,
+    load: {
+      content: () => import('./l3/content'),
+      play: () => import('./l3/play'),
+      fix: () => import('./l3/fix'),
+      hall: () => import('./l3/hall'),
+    },
   },
   {
     n: 4,
