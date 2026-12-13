@@ -333,15 +333,15 @@ export class Stage {
     const h = this.el.clientHeight;
     for (const lb of this.labels) {
       if (lb.visible && !lb.visible()) {
-        lb.el.style.display = 'none';
+        lb.el.style.visibility = 'hidden';
         continue;
       }
       const p = lb.pos().project(this.camera);
       if (p.z > 1 || p.z < -1) {
-        lb.el.style.display = 'none';
+        lb.el.style.visibility = 'hidden';
         continue;
       }
-      lb.el.style.display = '';
+      lb.el.style.visibility = '';
       const x = (p.x * 0.5 + 0.5) * w;
       const y = (-p.y * 0.5 + 0.5) * h + (typeof lb.dy === 'function' ? lb.dy() : lb.dy);
       lb.el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) translate(-50%, -50%)`;

@@ -192,8 +192,8 @@ const def: FixDef = {
     arrow.visible = false;
     scene.add(arrow);
     const forceTag = tag('', 'blue');
-    forceTag.style.display = 'none';
-    stage.addLabel(forceTag, () => jack.knobWorld().add(new THREE.Vector3(0, 0.12, 0)));
+    let forceOn = false;
+    stage.addLabel(forceTag, () => jack.knobWorld().add(new THREE.Vector3(0, 0.12, 0)), { visible: () => forceOn });
 
     // Tap targets
     stage.addPickable(car.body, () => pick('car'));
@@ -249,7 +249,7 @@ const def: FixDef = {
         jack.setArmsHeavy(s.arms === 'hd');
         lift(Y_START);
         arrow.visible = false;
-        forceTag.style.display = 'none';
+        forceOn = false;
         stage.invalidate(100);
       },
       async play(s, _id, r) {
@@ -263,7 +263,7 @@ const def: FixDef = {
           arrow.visible = true;
           forceTag.textContent = `${num(p.force)} N`;
           forceTag.className = `tag label3d ${r.pass ? 'blue' : 'red'}`;
-          forceTag.style.display = '';
+          forceOn = true;
         };
         if (r.pass) {
           const visibleTurns = Math.min(10, p.turns);

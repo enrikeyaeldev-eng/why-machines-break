@@ -40,6 +40,12 @@ export const LAWS: LawMeta[] = [
     machine: l('Two-speed gearbox', 'Caja de dos velocidades'),
     fixMachine: l('Bicycle', 'Bicicleta'),
     rule: 2,
+    load: {
+      content: () => import('./l2/content'),
+      play: () => import('./l2/play'),
+      fix: () => import('./l2/fix'),
+      hall: () => import('./l2/hall'),
+    },
   },
   {
     n: 3,

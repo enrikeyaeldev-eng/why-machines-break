@@ -587,6 +587,18 @@ svg {
   color: #a6f3c8;
   border-color: rgba(61, 220, 132, 0.5);
 }
+.tag.yellow {
+  color: #ffe08a;
+  border-color: rgba(255, 194, 26, 0.5);
+}
+.tag.violet {
+  color: #d6c9ff;
+  border-color: rgba(169, 139, 255, 0.5);
+}
+.tag.cyan {
+  color: #a8f0f0;
+  border-color: rgba(42, 212, 212, 0.5);
+}
 @keyframes bob {
   50% {
     margin-top: -4px;
@@ -1772,4 +1784,85 @@ details.sys[open] > summary::after {
   border-radius: 10px;
   background: var(--panel);
   border: 1px dashed var(--line2);
+}
+
+/* rows of buttons inside the sandbox controls */
+.btn-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.btn-row > .btn {
+  flex: 1 1 auto;
+}
+/* legend: symbol column + text column */
+.legend > div {
+  display: grid;
+  grid-template-columns: minmax(36px, auto) 1fr;
+  gap: 10px;
+  align-items: baseline;
+}
+.legend b {
+  min-width: 0;
+}
+/* small chart inside a result card */
+.pie-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin: 8px 0 4px;
+}
+.pie-row ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 13.5px;
+  display: grid;
+  gap: 3px;
+}
+.pie-row li::before {
+  content: '';
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 7px;
+  background: var(--c);
+  vertical-align: -1px;
+}
+/* energy bar overlay (law 3) */
+.ebar {
+  position: absolute;
+  left: 8px;
+  right: 60px;
+  bottom: 10px;
+  z-index: 3;
+  pointer-events: none;
+}
+.ebar-track {
+  display: flex;
+  height: 14px;
+  border-radius: 7px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.ebar-track > span {
+  display: block;
+  height: 100%;
+  transition: width 0.08s linear;
+}
+.ebar-keys {
+  display: flex;
+  gap: 12px;
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.ebar-keys b {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  margin-right: 5px;
 }
