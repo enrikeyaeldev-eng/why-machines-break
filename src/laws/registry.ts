@@ -131,6 +131,7 @@ export const LAWS: LawMeta[] = [
     machine: l('Flywheel and clutch', 'Volante y embrague'),
     fixMachine: l('Washing machine', 'Lavadora'),
     rule: 7,
+    load: { content: () => import('./l8/content'), play: () => import('./l8/play'), fix: () => import('./l8/fix'), hall: () => import('./l8/hall') },
   },
   {
     n: 9,

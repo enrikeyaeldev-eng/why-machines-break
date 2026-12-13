@@ -1915,3 +1915,15 @@ details.sys[open] > summary::after {
   color: #ffc39b;
   border-color: rgba(255, 122, 26, 0.55);
 }
+
+/* Law 8: live resonance curve in the sandbox controls */
+.res-chart {
+  display: grid;
+  gap: 6px;
+}
+.res-chart svg {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 4px 2px 0;
+}
