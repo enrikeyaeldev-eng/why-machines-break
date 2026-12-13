@@ -16,6 +16,8 @@ export interface PlayCtx {
 
 export interface PlayModule {
   intro: L;
+  /** Hint shown over the 3D view; null for none (default: the drag hint). */
+  hint?: L | null;
   challenges: ChallengeDef[];
   stageOpts: StageOpts;
   mount(ctx: PlayCtx): () => void;

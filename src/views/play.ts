@@ -27,7 +27,7 @@ export default async function play(container: HTMLElement, meta: LawMeta) {
   );
   ui.foot.appendChild(next);
   challenges.onAll = () => markStep(meta.n, 'play');
-  ui.hint(tr(S.dragHint));
+  ui.hint(mod.hint === null ? null : tr(mod.hint ?? S.dragHint));
   const unmount = ui.stage.ok ? mod.mount({ stage: ui.stage, hud: ui.hud, controls, challenges, law: meta.n }) : () => {};
   return () => {
     unmount();

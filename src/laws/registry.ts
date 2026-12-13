@@ -88,6 +88,12 @@ export const LAWS: LawMeta[] = [
     machine: l('Airliner window', 'Ventana de avión'),
     fixMachine: l('Conveyor drive shaft', 'Eje de una cinta transportadora'),
     rule: 6,
+    load: {
+      content: () => import('./l5/content'),
+      play: () => import('./l5/play'),
+      fix: () => import('./l5/fix'),
+      hall: () => import('./l5/hall'),
+    },
   },
   {
     n: 6,
