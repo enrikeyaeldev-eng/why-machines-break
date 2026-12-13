@@ -17,10 +17,9 @@ const def: FixDef = {
   machine: l('Scissor car jack', 'Gato de tijera'),
   who: l('Maria, flat tyre, roadside', 'María, rueda pinchada, en la carretera'),
   symptom: l('I can’t turn the jack handle at all. The car isn’t going up.', 'No puedo girar la manivela del gato. El auto no sube.'),
-  rule: 1,
-  ruleHow: l(
-    'Before blaming a part, follow the chain: hand → crank → screw → arms → car. Each link trades force for distance. Where is the trade too poor?',
-    'Antes de culpar a una pieza, sigue la cadena: mano → manivela → tornillo → brazos → auto. Cada eslabón cambia fuerza por distancia. ¿Dónde está mal el intercambio?',
+  lesson: l(
+    'Before you blame a part, follow the force from your hand to the load: hand, crank, screw, arms, car. Every link trades force for distance, so the fault is in the link where the trade is too poor, which is not always the part that looks worst.',
+    'Antes de culpar a una pieza, sigue la fuerza desde tu mano hasta la carga: mano, manivela, tornillo, brazos, auto. Cada eslabón cambia fuerza por distancia, así que la falla está en el eslabón donde el cambio es demasiado pobre, que no siempre es la pieza con peor aspecto.',
   ),
   system: l(
     'Turning the crank turns the screw. Each turn pulls the two side joints a few millimetres closer, which squeezes the scissor arms and pushes the top up. A healthy jack needs only a comfortable push on the knob (well under 150 N) and about 30 turns.',

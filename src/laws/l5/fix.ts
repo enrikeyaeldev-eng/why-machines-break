@@ -35,13 +35,12 @@ const def: FixDef = {
   machine: l('Conveyor drive shaft', 'Eje motriz de una cinta transportadora'),
   who: l('Marta, maintenance at a parcel depot', 'Marta, mantenimiento en un depósito de paquetes'),
   symptom: l(
-    'The drive shaft of our main conveyor snaps about once a month. We’ve replaced the shaft, the bearings, even the motor. It keeps snapping. The notes from the last few months are in the audit trail below.',
-    'El eje motriz de nuestra cinta principal se rompe más o menos una vez al mes. Cambiamos el eje, los rodamientos y hasta el motor. Se sigue rompiendo. Las notas de los últimos meses están abajo, en el registro.',
+    'The drive shaft of our main conveyor snaps about once a month. We’ve replaced the shaft, the bearings, even the motor. It keeps snapping. Our notes from the last few months are in the notebook below.',
+    'El eje motriz de nuestra cinta principal se rompe más o menos una vez al mes. Cambiamos el eje, los rodamientos y hasta el motor. Se sigue rompiendo. Nuestras notas de los últimos meses están abajo, en el cuaderno.',
   ),
-  rule: 6,
-  ruleHow: l(
-    'Write down what you changed, what happened, and where it broke. The pattern you need is often already in the notes.',
-    'Anota qué cambiaste, qué pasó y dónde se rompió. El patrón que necesitas muchas veces ya está en las notas.',
+  lesson: l(
+    'Write down what you changed, what happened and exactly where it broke. Four new shafts, new bearings and a bigger motor changed nothing, and the notes showed it. The one fact nobody wrote down, where it broke, was the clue that mattered.',
+    'Anota qué cambiaste, qué pasó y dónde exactamente se rompió. Cuatro ejes nuevos, rodamientos nuevos y un motor más grande no cambiaron nada, y las notas lo mostraban. El único dato que nadie anotó, dónde se rompía, era la pista que importaba.',
   ),
   system: l(
     'A motor and gearbox turn the head drum of the conveyor through a steel shaft resting on two bearings. Every turn, the belt’s pull bends the shaft one way and then back: one load cycle per turn, more than 100,000 a day.',

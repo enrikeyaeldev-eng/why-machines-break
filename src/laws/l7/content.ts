@@ -51,40 +51,40 @@ const content: LawContent = {
     {
       kind: 'text',
       kicker: l('Boston, 15 January 1919', 'Boston, 15 de enero de 1919'),
-      title: l('A wave of syrup', 'Una ola de almíbar'),
+      title: l('A wave of syrup', 'Una ola de melaza'),
       body: l(
-        'In Boston’s North End stood a steel tank 15 m tall, holding 8.7 million litres of molasses. Just after noon it split open. A brown wave several metres high swept through the streets at about 50 km/h, crushing houses and bending the girders of an elevated railway. 21 people died and about 150 were hurt.',
-        'En el North End de Boston había un tanque de acero de 15 m de alto con 8,7 millones de litros de melaza. Poco después del mediodía se partió. Una ola marrón de varios metros de altura barrió las calles a unos 50 km/h, aplastando casas y doblando las vigas de un tren elevado. Murieron 21 personas y unas 150 resultaron heridas.',
+        'In Boston’s North End stood a steel tank 15 m tall and 27 m across, holding about 8.7 million litres of molasses, a thick sugar syrup. At about 12:30 pm it burst. A brown wave up to 8 m high rushed through the streets at around 56 km/h, crushing buildings and bending the steel girders of an elevated railway. 21 people died and about 150 were injured.',
+        'En el North End de Boston había un tanque de acero de 15 m de alto y 27 m de ancho, con unos 8,7 millones de litros de melaza, un almíbar espeso de azúcar. Hacia las 12:30 reventó. Una ola marrón de hasta 8 m de alto corrió por las calles a unos 56 km/h, aplastando edificios y doblando las vigas de acero de un tren elevado. Murieron 21 personas y unas 150 resultaron heridas.',
       ),
     },
     diagram(
       {
-        kicker: l('What a liquid does', 'Lo que hace un líquido'),
+        kicker: l('How a liquid pushes', 'Cómo empuja un líquido'),
         title: l('It pushes on every wall', 'Empuja todas las paredes'),
         caption: l(
-          'A liquid doesn’t only press down on the floor. It pushes sideways on every wall, at right angles, and harder the deeper you go, because more liquid sits above that spot.',
-          'Un líquido no solo aprieta el piso. Empuja de lado cada pared, en ángulo recto, y más fuerte cuanto más hondo, porque hay más líquido encima de ese punto.',
+          'A liquid doesn’t just press down on the floor of its tank. It also pushes outward on every wall, and the deeper you go, the harder it pushes, because more liquid is stacked above that spot. So the bottom of a tall tank’s wall takes the biggest push.',
+          'Un líquido no solo aprieta el fondo de su tanque. También empuja hacia afuera cada pared, y cuanto más hondo, más fuerte empuja, porque hay más líquido apilado encima de ese punto. Así que la base de la pared de un tanque alto recibe el mayor empuje.',
         ),
       },
       tankSvg,
     ),
     {
       kind: 'stat',
-      kicker: l('At the foot of the wall', 'Al pie de la pared'),
+      kicker: l('At the bottom of the wall', 'En la base de la pared'),
       stat: '21',
-      statUnit: l('tonnes per m²', 'toneladas por m²'),
+      statUnit: l('tonnes on every m²', 'toneladas en cada m²'),
       body: l(
-        'Molasses is 1.4 times heavier than water. Fifteen metres of it pressed on the bottom of the wall with about 206 kPa: like stacking 21 tonnes on every square metre, pushing outward. The steel there was thinner than it needed to be.',
-        'La melaza pesa 1,4 veces más que el agua. Quince metros de ella apretaban la base de la pared con unos 206 kPa: como apilar 21 toneladas en cada metro cuadrado, empujando hacia afuera. El acero ahí era más delgado de lo necesario.',
+        'Molasses is 1.4 times as heavy as water. When the tank was full, 15 m of it pushed out on the bottom of the wall with a pressure of about 206 kPa, as if 21 tonnes were resting on every square metre. A 2014 study found the steel was only about half as thick as it should have been, even by the standards of the time.',
+        'La melaza pesa 1,4 veces lo que el agua. Con el tanque lleno, sus 15 m empujaban la base de la pared con una presión de unos 206 kPa, como si hubiera 21 toneladas apoyadas en cada metro cuadrado. Un estudio de 2014 halló que el acero tenía solo la mitad del grosor que debía, incluso con las normas de la época.',
       ),
     },
     {
       kind: 'text',
-      kicker: l('Never tested', 'Nunca probado'),
+      kicker: l('The warning signs', 'Las señales de aviso'),
       title: l('Painted brown', 'Pintado de marrón'),
       body: l(
-        'The tank was built in a hurry and never properly tested: it was filled with just 15 cm of water. Once full, it leaked so much that it was painted brown to hide the streaks. The walls were telling everyone the pressure was too much.',
-        'El tanque se construyó con prisa y nunca se probó como correspondía: lo llenaron con solo 15 cm de agua. Ya lleno, goteaba tanto que lo pintaron de marrón para esconder las manchas. Las paredes le avisaban a todos que la presión era demasiada.',
+        'The tank was badly built and never properly tested. It leaked from the day it was first filled, so badly that the company painted it brown to hide the streaks, and neighbours collected the drips to take home. The leaks were the walls warning that the pressure was too much for them.',
+        'El tanque estaba mal construido y nunca se probó como correspondía. Goteaba desde el primer día en que lo llenaron, tanto que la empresa lo pintó de marrón para esconder las manchas, y los vecinos recogían las gotas para llevárselas a casa. Las fugas eran las paredes avisando que la presión era demasiada para ellas.',
       ),
     },
     diagram(
@@ -92,8 +92,8 @@ const content: LawContent = {
         kicker: l('The useful side', 'El lado útil'),
         title: l('Squeeze here, push there', 'Aprieta aquí, empuja allá'),
         caption: l(
-          'Push on a trapped liquid and the pressure rises everywhere in it, equally. A small piston makes a big pressure from a small push; a big piston turns that same pressure back into a big force. That’s how your foot stops a car and a jack lifts one.',
-          'Empuja un líquido encerrado y la presión sube en todas partes por igual. Un pistón chico crea mucha presión con poco empuje; un pistón grande convierte esa misma presión en mucha fuerza. Así tu pie frena un auto y un gato lo levanta.',
+          'The same behaviour is very useful. Push on a liquid trapped in a closed system and its pressure rises by the same amount everywhere. Push a small piston and you get a high pressure from a small force; let that pressure act on a big piston and it turns back into a big force. That’s how your foot stops a car and a hydraulic jack lifts one.',
+          'Ese mismo comportamiento es muy útil. Empuja un líquido encerrado en un sistema cerrado y su presión sube lo mismo en todas partes. Empuja un pistón chico y consigues mucha presión con poca fuerza; deja que esa presión actúe sobre un pistón grande y vuelve a ser una fuerza grande. Así tu pie frena un auto y un gato hidráulico lo levanta.',
         ),
       },
       pascalSvg,
@@ -101,8 +101,8 @@ const content: LawContent = {
     {
       kind: 'law',
       body: l(
-        'Pressure is force spread over area. Squeeze a trapped liquid and the pressure is the same in every direction and every corner, so it pushes out on every wall. Use it to multiply force with a big piston. Respect it in tanks, pipes and seals, and keep air out: air squashes, liquid doesn’t.',
-        'La presión es fuerza repartida en un área. Aprieta un líquido encerrado y la presión es la misma en toda dirección y rincón, así que empuja hacia afuera cada pared. Úsala para multiplicar fuerza con un pistón grande. Respétala en tanques, tubos y sellos, y no dejes entrar aire: el aire se comprime, el líquido no.',
+        'Pressure is force spread over an area. At any point in a liquid it pushes equally in every direction, and it grows with depth; push on a trapped liquid and the extra pressure reaches every corner. Respect it in tanks, pipes and seals. Use it to multiply force with a big piston. And keep air out of hydraulic systems: air squashes, but liquid doesn’t.',
+        'La presión es fuerza repartida sobre un área. En cada punto de un líquido empuja igual en todas direcciones, y crece con la profundidad; empuja un líquido encerrado y la presión extra llega a cada rincón. Respétala en tanques, tubos y sellos. Úsala para multiplicar fuerza con un pistón grande. Y no dejes entrar aire en un sistema hidráulico: el aire se comprime, el líquido no.',
       ),
     },
   ],
@@ -143,6 +143,15 @@ const content: LawContent = {
       answer: 0,
       explain: l('Pressure grows with depth, so the bottom of a dam, a tank or a molasses wall carries the biggest push.', 'La presión crece con la profundidad, así que la base de una represa, de un tanque o de la pared de melaza aguanta el mayor empuje.'),
     },
+  ],
+  sources: [
+    { kind: 'story', title: 'Great Molasses Flood', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Great_Molasses_Flood' },
+    { kind: 'story', title: '100 years ago today: Molasses crashes through Boston’s North End', site: 'City of Boston', url: 'https://www.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end' },
+    { kind: 'story', title: 'Great Molasses Flood of 1919', site: 'HISTORY', url: 'https://www.history.com/articles/the-great-molasses-flood-of-1919' },
+    { kind: 'science', title: '11.4 Variation of Pressure with Depth in a Fluid', site: 'OpenStax College Physics', url: 'https://openstax.org/books/college-physics/pages/11-4-variation-of-pressure-with-depth-in-a-fluid' },
+    { kind: 'science', title: '11.5 Pascal’s Principle', site: 'OpenStax College Physics', url: 'https://openstax.org/books/college-physics/pages/11-5-pascals-principle' },
+    { kind: 'science', title: 'Hydraulic brake', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hydraulic_brake' },
+    { kind: 'science', title: 'Brake bleeding', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Brake_bleeding' },
   ],
   formula: {
     visual: (host) =>
@@ -190,8 +199,8 @@ const content: LawContent = {
       { sym: 'A', text: l('the area it pushes on, in cm².', 'el área sobre la que empuja, en cm².'), color: 'var(--blue)' },
     ],
     reading: l(
-      'Pressure is how concentrated a push is. Push a small area and you get a big pressure; let that pressure act on a big area and you get a big force back (F = P × A), paid for with extra travel.',
-      'La presión es qué tan concentrado está un empuje. Empuja un área chica y obtienes mucha presión; deja que esa presión actúe sobre un área grande y recuperas mucha fuerza (F = P × A), pagada con más recorrido.',
+      'Pressure tells you how concentrated a push is. Push on a small area and you get a high pressure; let that pressure act on a big area and you get a big force back, because F = P × A. The price is distance: the big piston moves much less than the small one.',
+      'La presión dice qué tan concentrado está un empuje. Empuja sobre un área chica y consigues mucha presión; deja que esa presión actúe sobre un área grande y recuperas una fuerza grande, porque F = P × A. El precio es la distancia: el pistón grande se mueve mucho menos que el chico.',
     ),
   },
 };

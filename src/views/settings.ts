@@ -102,8 +102,8 @@ export default function settings(root: HTMLElement) {
         { style: { margin: '0 0 10px' } },
         tr(
           l(
-            'Why Machines Break teaches mechanics as nine short laws. Each law: a real failure story, a 3D sandbox, a broken machine to debug, and a formula you will remember.',
-            'Por qué se rompen las máquinas enseña mecánica en nueve leyes cortas. Cada ley: la historia de un fallo real, un laboratorio 3D, una máquina rota que depurar y una fórmula que recordarás.',
+            'Why Machines Break teaches mechanics as nine short laws. Each law starts with a real failure, lets you play with the idea in a 3D sandbox, then hands you a broken machine to fix, and ends with one formula and three questions.',
+            'Por qué se rompen las máquinas enseña mecánica en nueve leyes cortas. Cada ley empieza con un fallo real, te deja jugar con la idea en un laboratorio 3D, luego te da una máquina rota para arreglar, y termina con una fórmula y tres preguntas.',
           ),
         ),
       ),
@@ -112,8 +112,8 @@ export default function settings(root: HTMLElement) {
         { class: 'muted', style: { margin: 0, fontSize: '14px' } },
         tr(
           l(
-            'The debugging method follows David J. Agans’ nine rules from “Debugging” (2002). Numbers in the sandboxes come from simple, honest models: good for intuition, not for designing real machines.',
-            'El método de depuración sigue las nueve reglas de David J. Agans en “Debugging” (2002). Los números de los laboratorios salen de modelos simples y honestos: sirven para la intuición, no para diseñar máquinas reales.',
+            'The way the fix-it cases work (watch it fail, inspect, change one thing, test again) is inspired by David J. Agans’ book “Debugging” (2002). Each story lists its sources at the end. Numbers in the sandboxes come from simple, honest models: good for intuition, not for designing real machines.',
+            'La forma de trabajar en los casos para arreglar (míralo fallar, inspecciona, cambia una cosa, vuelve a probar) está inspirada en el libro “Debugging” de David J. Agans (2002). Cada historia muestra sus fuentes al final. Los números de los laboratorios salen de modelos simples y honestos: sirven para la intuición, no para diseñar máquinas reales.',
           ),
         ),
       ),

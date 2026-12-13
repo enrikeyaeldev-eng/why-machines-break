@@ -10,7 +10,6 @@ export interface LawMeta {
   icon: string;
   machine: L;
   fixMachine: L;
-  rule: number;
   load?: LawLoaders;
 }
 
@@ -23,7 +22,6 @@ export const LAWS: LawMeta[] = [
     icon: ICONS[1],
     machine: l('Scissor jack', 'Gato de tijera'),
     fixMachine: l('Scissor car jack', 'Gato de tijera'),
-    rule: 1,
     load: {
       content: () => import('./l1/content'),
       play: () => import('./l1/play'),
@@ -39,7 +37,6 @@ export const LAWS: LawMeta[] = [
     icon: ICONS[2],
     machine: l('Two-speed gearbox', 'Caja de dos velocidades'),
     fixMachine: l('Bicycle', 'Bicicleta'),
-    rule: 2,
     load: {
       content: () => import('./l2/content'),
       play: () => import('./l2/play'),
@@ -55,7 +52,6 @@ export const LAWS: LawMeta[] = [
     icon: ICONS[3],
     machine: l('Disc brake', 'Freno de disco'),
     fixMachine: l('E-scooter', 'Patinete eléctrico'),
-    rule: 3,
     load: {
       content: () => import('./l3/content'),
       play: () => import('./l3/play'),
@@ -71,7 +67,6 @@ export const LAWS: LawMeta[] = [
     icon: ICONS[4],
     machine: l('Coil-over suspension', 'Suspensión con resorte'),
     fixMachine: l('Garden footbridge', 'Puente peatonal'),
-    rule: 5,
     load: {
       content: () => import('./l4/content'),
       play: () => import('./l4/play'),
@@ -87,7 +82,6 @@ export const LAWS: LawMeta[] = [
     icon: ICONS[5],
     machine: l('Airliner window', 'Ventana de avión'),
     fixMachine: l('Conveyor drive shaft', 'Eje de una cinta transportadora'),
-    rule: 6,
     load: {
       content: () => import('./l5/content'),
       play: () => import('./l5/play'),
@@ -103,7 +97,6 @@ export const LAWS: LawMeta[] = [
     icon: ICONS[6],
     machine: l('Ball bearing', 'Rodamiento de bolas'),
     fixMachine: l('Go-kart', 'Go-kart'),
-    rule: 4,
     load: {
       content: () => import('./l6/content'),
       play: () => import('./l6/play'),
@@ -119,7 +112,6 @@ export const LAWS: LawMeta[] = [
     icon: ICONS[7],
     machine: l('Hydraulic bottle jack', 'Gato hidráulico de botella'),
     fixMachine: l('Car brakes', 'Frenos de auto'),
-    rule: 8,
     load: { content: () => import('./l7/content'), play: () => import('./l7/play'), fix: () => import('./l7/fix'), hall: () => import('./l7/hall') },
   },
   {
@@ -130,7 +122,6 @@ export const LAWS: LawMeta[] = [
     icon: ICONS[8],
     machine: l('Flywheel and clutch', 'Volante y embrague'),
     fixMachine: l('Washing machine', 'Lavadora'),
-    rule: 7,
     load: { content: () => import('./l8/content'), play: () => import('./l8/play'), fix: () => import('./l8/fix'), hall: () => import('./l8/hall') },
   },
   {
@@ -141,7 +132,7 @@ export const LAWS: LawMeta[] = [
     icon: ICONS[9],
     machine: l('Four-stroke engine', 'Motor de cuatro tiempos'),
     fixMachine: l('Car cooling system', 'Refrigeración del auto'),
-    rule: 9,
+    load: { content: () => import('./l9/content'), play: () => import('./l9/play'), fix: () => import('./l9/fix'), hall: () => import('./l9/hall') },
   },
 ];
 

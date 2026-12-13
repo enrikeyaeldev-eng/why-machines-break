@@ -83,8 +83,6 @@ export interface FixDef {
   machine: L;
   who: L;
   symptom: L;
-  rule: number;
-  ruleHow: L;
   system: L;
   parts: FixPart[];
   changes: FixChange[];
@@ -97,10 +95,12 @@ export interface FixDef {
   debrief(s: FixState): L;
   stageOpts: StageOpts;
   build(stage: Stage, pick: (partId: string) => void): FixScene;
-  /** Optional: a second opinion you can ask for (rule 8: get a fresh view). */
+  /** Optional: a second opinion you can ask for. */
   freshView?: { who: L; says: L };
-  /** Optional: earlier entries already in the audit trail (rule 6). */
+  /** Optional: earlier entries already in the notebook (what was tried before). */
   history?: L[];
+  /** Optional: a troubleshooting lesson this case teaches, shown once it is fixed. */
+  lesson?: L;
 }
 
 export interface FixModule {

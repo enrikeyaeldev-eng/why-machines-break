@@ -32,38 +32,38 @@ const content: LawContent = {
   story: [
     {
       kind: 'text',
-      kicker: l('Mannheim, August 1888', 'Mannheim, agosto de 1888'),
-      title: l('A secret road trip', 'Un viaje en secreto'),
+      kicker: l('Mannheim, 5 August 1888', 'Mannheim, 5 de agosto de 1888'),
+      title: l('The first long drive', 'El primer viaje largo'),
       body: l(
-        'Before dawn, Bertha Benz rolls her husband’s Motorwagen out of the workshop without telling him. With her two teenage sons she sets off to visit her mother, 106 km away. No car has ever been driven that far.',
-        'Antes del amanecer, Bertha Benz saca el Motorwagen de su marido del taller sin decirle nada. Con sus dos hijos adolescentes sale a visitar a su madre, a 106 km. Nadie ha conducido un auto tan lejos.',
+        'Carl Benz had built a motor car, but people doubted it was good for anything. So before dawn, while Carl was still asleep, his wife Bertha took the car and set off with their sons Eugen, 15, and Richard, 13, to visit her mother in Pforzheim, 106 km away. Nobody had ever driven a car that far.',
+        'Karl Benz había construido un automóvil, pero la gente dudaba de que sirviera para algo. Así que antes del amanecer, mientras Karl dormía, su esposa Bertha tomó el auto y salió con sus hijos Eugen, de 15 años, y Richard, de 13, a visitar a su madre en Pforzheim, a 106 km. Nadie había conducido un auto tan lejos.',
       ),
     },
     {
       kind: 'text',
       kicker: l('On the road', 'En el camino'),
-      title: l('Hat pins and shoe leather', 'Horquillas y cuero de zapatero'),
+      title: l('She fixed it as she went', 'Lo arregló sobre la marcha'),
       body: l(
-        'She buys fuel at a pharmacy, clears a blocked fuel line with her hat pin and has a shoemaker nail leather onto the wooden brake blocks. But one problem can’t be fixed with a hat pin.',
-        'Compra combustible en una farmacia, desatasca un conducto con su horquilla y le pide a un zapatero que clave cuero en los frenos de madera. Pero hay un problema que no se arregla con una horquilla.',
+        'There were no petrol stations, so she bought fuel, a cleaning solvent called ligroin, at a pharmacy in Wiesloch. She cleared a blocked fuel line with her hat pin, and when the wooden brakes wore down, a shoemaker nailed leather onto them. Those problems she could fix. The hills were a different kind of problem.',
+        'No había gasolineras, así que compró combustible, un disolvente de limpieza llamado ligroína, en una farmacia de Wiesloch. Desatascó un conducto de combustible con su alfiler de sombrero y, cuando los frenos de madera se gastaron, un zapatero les clavó cuero. Esos problemas los pudo arreglar. Las cuestas eran otro tipo de problema.',
       ),
     },
     {
       kind: 'text',
       kicker: l('The hills', 'Las cuestas'),
-      title: l('Everybody out and push', 'Todos abajo a empujar'),
+      title: l('Too weak to climb', 'Sin fuerza para subir'),
       body: l(
-        'The car has two speeds, both made for flat roads. On every steep hill the little engine labours, slows down and gives up. Her sons jump out and push.',
-        'El auto tiene dos velocidades, ambas pensadas para el llano. En cada cuesta empinada el motorcito se esfuerza, se frena y se rinde. Sus hijos se bajan a empujar.',
+        'The car had only two gears, and both were made for flat roads. On steep hills the small engine couldn’t turn the wheels with enough force, so the car slowed down and stopped, and the boys had to get out and push.',
+        'El auto tenía solo dos marchas, y ambas estaban pensadas para el llano. En las cuestas empinadas el pequeño motor no podía girar las ruedas con suficiente fuerza, así que el auto se frenaba y se detenía, y los chicos tenían que bajarse a empujar.',
       ),
     },
     diagram(
       {
-        kicker: l('The idea', 'La idea'),
+        kicker: l('Why gears help', 'Por qué ayudan los engranajes'),
         title: l('Small drives big', 'Chico mueve a grande'),
         caption: l(
-          'A small gear turning a big one makes it turn slower, but with more twist (torque). A big gear driving a small one does the opposite. A hill needs twist.',
-          'Un engranaje chico que mueve a uno grande lo hace girar más lento, pero con más fuerza de giro (torque). Uno grande que mueve a uno chico hace lo contrario. Una cuesta necesita torque.',
+          'The twisting force on a wheel or shaft is called torque. When a small gear drives a big one, the big one turns more slowly but with more torque. A big gear driving a small one does the opposite: faster, but weaker. A hill needs torque, so climbing needs a gear that turns the wheels slowly and strongly.',
+          'La fuerza que hace girar una rueda o un eje se llama torque. Cuando un engranaje chico mueve a uno grande, el grande gira más lento pero con más torque. Uno grande que mueve a uno chico hace lo contrario: más rápido, pero con menos fuerza. Una cuesta pide torque, así que para subir hace falta una marcha que gire las ruedas lento y con fuerza.',
         ),
       },
       pairSvg,
@@ -73,15 +73,15 @@ const content: LawContent = {
       kicker: l('Her report', 'Su informe'),
       title: l('Add a gear for hills', 'Falta una marcha para cuestas'),
       body: l(
-        'Back home, Bertha tells Karl what the trip taught her: the car needs another, lower gear for climbing. Every car, bike and lift since has one.',
-        'De vuelta, Bertha le cuenta a Karl lo que aprendió en el viaje: el auto necesita otra marcha, más corta, para subir. Desde entonces todo auto, bici y ascensor la tiene.',
+        'Bertha reached Pforzheim after dark and sent Carl a telegram. Back home, she told him what the trip had taught her, and one of her suggestions was an extra, lower gear for climbing hills. Today every car, and most bicycles, has low gears for exactly that job.',
+        'Bertha llegó a Pforzheim ya de noche y le envió un telegrama a Karl. De vuelta en casa le contó lo que había aprendido en el viaje, y una de sus propuestas fue una marcha extra, más corta, para subir cuestas. Hoy todos los autos, y casi todas las bicicletas, tienen marchas cortas justo para eso.',
       ),
     },
     {
       kind: 'law',
       body: l(
-        'Gears don’t create power. They trade: more twist at lower speed, or more speed with less twist. To climb, gear down and accept going slower.',
-        'Los engranajes no crean potencia. Intercambian: más torque a menos velocidad, o más velocidad con menos torque. Para subir, baja de marcha y acepta ir más lento.',
+        'Gears can’t add power. They only trade torque for speed: a small gear driving a big one gives more torque and less speed, and a big gear driving a small one gives more speed and less torque. That’s why you shift down to climb a hill: you accept going slower in order to push harder.',
+        'Los engranajes no pueden sumar potencia. Solo cambian torque por velocidad: un engranaje chico que mueve a uno grande da más torque y menos velocidad, y uno grande que mueve a uno chico da más velocidad y menos torque. Por eso bajas de marcha para subir una cuesta: aceptas ir más lento para empujar con más fuerza.',
       ),
     },
   ],
@@ -132,6 +132,16 @@ const content: LawContent = {
       ),
     },
   ],
+  sources: [
+    { kind: 'story', title: 'Bertha Benz', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bertha_Benz' },
+    { kind: 'story', title: 'Bertha Benz', site: 'National Motor Museum, Beaulieu', url: 'https://nationalmotormuseum.org.uk/story-of-motoring/motoring-topics/international-womens-day-and-womens-history-month/bertha-benz/' },
+    { kind: 'story', title: 'Bertha Benz Memorial Route', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bertha_Benz_Memorial_Route' },
+    { kind: 'story', title: 'Scientist of the Day: Bertha Benz, Pioneer of the Automotive Road Trip', site: 'Linda Hall Library', url: 'https://www.lindahall.org/about/news/scientist-of-the-day/bertha-benz/' },
+    { kind: 'science', title: '9.2 The Second Condition for Equilibrium (torque)', site: 'OpenStax College Physics', url: 'https://openstax.org/books/college-physics/pages/9-2-the-second-condition-for-equilibrium' },
+    { kind: 'science', title: 'Torque', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Torque' },
+    { kind: 'science', title: 'Gear train', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Gear_train' },
+    { kind: 'science', title: 'Bicycle gearing', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Bicycle_gearing' },
+  ],
   formula: {
     visual: (host) =>
       sliderVisual(host, {
@@ -175,8 +185,8 @@ const content: LawContent = {
       { sym: 'N', text: l('number of teeth on each gear.', 'número de dientes de cada engranaje.'), color: 'var(--accent)' },
     ],
     reading: l(
-      'The output gets the tooth ratio times more torque and turns that many times slower. Torque × speed (power) stays the same, minus a little friction.',
-      'La salida recibe tantas veces más torque como indica la relación de dientes, y gira esas mismas veces más lento. Torque × velocidad (potencia) se mantiene, menos un poco de fricción.',
+      'The output gear turns more slowly than the input gear, by the ratio of their teeth, and in exchange it gets that many times more torque. Torque × turning speed is the power, and it stays the same, apart from a little lost to friction. So a 3 to 1 gear pair gives three times the torque at a third of the speed.',
+      'El engranaje de salida gira más lento que el de entrada, según la relación de dientes, y a cambio recibe esas mismas veces más torque. Torque × velocidad de giro es la potencia, y se mantiene, salvo un poco que se pierde por fricción. Así que un par de engranajes de 3 a 1 da el triple de torque a un tercio de la velocidad.',
     ),
   },
 };

@@ -1,8 +1,8 @@
 # Why Machines Break — Curriculum
 
-Nine short, memorable laws of mechanical engineering, taught the way David J. Agans'
-*Debugging: The 9 Indispensable Rules* teaches debugging: a punchy name, a picture you
-can't forget, and practice on things that are actually broken.
+Nine short, memorable laws of mechanical engineering: a punchy name, a picture you can't
+forget, and practice on things that are actually broken. The fix-it method is inspired by
+David J. Agans' book *Debugging* (2002), without copying its structure.
 
 Every law is one ~15-minute session in four parts:
 
@@ -13,23 +13,25 @@ Every law is one ~15-minute session in four parts:
 | **Fix it** | 5 min | A broken 3D machine. Make it fail → look → form a hypothesis → change ONE thing → test |
 | **Lock it in** | 2 min | Mnemonic, the one formula (shown visually first), 3 questions that come back later as spaced review |
 
-Each **Fix it** also spotlights one of Agans' nine debugging rules, so by the end the
-learner has met all nine rules on nine real machines:
+Every **Fix it** uses the same simple method (watch it fail, inspect, change one thing, test
+it again), and each case ends with one troubleshooting habit it teaches:
 
-| Law | Fix-it machine | Debugging rule in the spotlight |
+| Law | Fix-it machine | Habit the case teaches |
 |---|---|---|
-| 1 | Scissor car jack | Understand the system |
-| 2 | Bicycle | Make it fail |
-| 3 | E-scooter | Quit thinking and look |
+| 1 | Scissor car jack | Follow the force from input to load |
+| 2 | Bicycle | Test where and how it fails |
+| 3 | E-scooter | Look instead of guessing: follow the energy |
 | 4 | Garden footbridge | Change one thing at a time |
-| 5 | Conveyor drive shaft | Keep an audit trail |
-| 6 | Go-kart | Divide and conquer |
-| 7 | Car brakes | Get a fresh view |
-| 8 | Washing machine | Check the plug |
-| 9 | Car cooling system | If you didn't fix it, it ain't fixed |
+| 5 | Conveyor drive shaft | Write down what changed and where it broke |
+| 6 | Go-kart | Measure halfway to halve the search |
+| 7 | Car brakes | Ask a second opinion: symptoms, not theories |
+| 8 | Washing machine | Check the obvious things first |
+| 9 | Car cooling system | Prove the fix with the test that failed |
 
 Rules of the course: at most one formula per law, always after a picture; no calculus;
-everything numeric is computed live in the sandbox from simple, honest models.
+everything numeric is computed live in the sandbox from simple, honest models. Story cards are
+written as connected explanations (cause, then effect), and every law lists its sources at the
+end of the story and on the Lock it in page.
 
 ---
 
@@ -67,8 +69,7 @@ everything numeric is computed live in the sandbox from simple, honest models.
 - **Play — Gear-driven winch.** A motor with limited torque drives a winch through two gears whose
   tooth counts you drag. Lift a heavy crate (it stalls until you gear down) or a light bucket as fast
   as possible. Live: rpm and torque in/out, lifting speed, power, stall warning.
-- **Fix it — The bike that can't climb.** Stuck on a 12 % hill. Bike works fine on the flat (rule:
-  *make it fail* — test where it fails). Root cause: track gearing (52-tooth chainring, 11-tooth cog).
+- **Fix it — The bike that can't climb.** Stuck on a 12 % hill. Bike works fine on the flat (habit: *make it fail* — test where it fails). Root cause: track gearing (52-tooth chainring, 11-tooth cog).
   Red herrings: tyre pressure, a "heavier rider" note, brakes. Fit a 28-tooth cog: up the hill, but
   top speed on the flat drops from ~54 to ~21 km/h.
 - **Machine Hall:** Two-speed gearbox (shafts, gears, selector, casing).
@@ -78,7 +79,7 @@ everything numeric is computed live in the sandbox from simple, honest models.
 
 - **Mnemonic:** "Energy never vanishes. Find where it went."  **Icon:** an arrow splitting into a useful arrow and a wavy heat arrow.
 - **Formula:** `KE = ½ m v²` — shown as squares: double the speed, four times the energy.
-- **Story — Columbia (2003).** A 0.76 kg piece of foam hit the wing at about 870 km/h (545 mph). "It's just foam" —
+- **Story — Columbia (2003).** A 0.76 kg piece of foam hit the wing at about 880 km/h (545 mph). "It's just foam" —
   but it carried about the energy of a small car hitting a wall at 24 km/h, and cracked the wing's
   leading edge. On re-entry the orbiter turns its enormous speed into heat; through the hole, the heat
   went into the wing.
@@ -88,7 +89,7 @@ everything numeric is computed live in the sandbox from simple, honest models.
   Challenges: reach the far rim · find where the energy went with friction on · double the speed and
   read the energy.
 - **Fix it — The scooter that lost its range.** Range dropped from 30 km to 12 km. Tools: a
-  thermal camera (rule: *quit thinking and look*). The rear brake is dragging and glowing; battery
+  thermal camera (habit: *quit thinking and look*). The rear brake is dragging and glowing; battery
   swap and tyre inflation are red herrings. Range test shows an energy budget pie.
 - **Machine Hall:** Disc brake (rotor, caliper, pads, piston, bleed nipple).
 
@@ -106,7 +107,7 @@ everything numeric is computed live in the sandbox from simple, honest models.
   compression, deflection is shown exaggerated and as numbers.
 - **Fix it — The bouncy footbridge.** It sags 7 cm with three people on it. Root cause: the two beams
   were laid flat. Red herrings: thicker deck boards, a third flat beam (helps, not enough), a handrail.
-  Rule: *change one thing at a time*. Turning the beams on edge makes them 16× stiffer.
+  Habit: *change one thing at a time*. Turning the beams on edge makes them 16× stiffer.
 - **Machine Hall:** Coil-over suspension (spring, damper, mounts).
 
 ## Law 5 — It breaks at the weakest point
@@ -122,7 +123,7 @@ everything numeric is computed live in the sandbox from simple, honest models.
   rounded-square, slit. Live heatmap and peak-stress number. Then "fly" thousands of cycles and watch a
   crack grow from the hottest spot.
 - **Fix it — The shaft that keeps snapping.** A conveyor shaft breaks every few weeks. The audit
-  trail of past failures (rule: *keep an audit trail*) shows: always at the same shoulder. Root cause:
+  trail of past failures (habit: *keep an audit trail*) shows: always at the same shoulder. Root cause:
   a sharp 90° step. Red herrings: stronger steel (helps a bit), bigger motor, bearings. Add a fillet radius.
 - **Machine Hall:** Airliner window (outer pane, inner pane, seal, rounded frame, doubler).
 
@@ -136,7 +137,7 @@ everything numeric is computed live in the sandbox from simple, honest models.
   greased enough, and friction slowly wore the threads away until they stripped.
 - **Play — Slide & bolt lab.** *Slide:* tilt a ramp until a block breaks free; swap material pairs,
   add oil. *Bolt:* tighten with a wrench and see where the torque goes (mostly friction!), dry vs oiled.
-- **Fix it — The slow, smelly go-kart.** Engine screams, kart crawls. Rule: *divide and conquer* —
+- **Fix it — The slow, smelly go-kart.** Engine screams, kart crawls. Habit: *divide and conquer* —
   measure rpm at the engine, the belt and the axle to find where speed is lost. Root cause: slack
   belt slipping. Red herrings: dry axle bearing, spark plug, bigger engine.
 - **Machine Hall:** Ball bearing (races, balls, cage, seals).
@@ -152,7 +153,7 @@ everything numeric is computed live in the sandbox from simple, honest models.
 - **Play — Hydraulic lift.** Two connected cylinders; drag their sizes, push the small piston and lift
   a car. Pressure gauge and arrows on every wall; the small piston must travel far (Law 1 again).
   Add an air bubble and feel the pedal go spongy.
-- **Fix it — The spongy brake pedal.** The pedal sinks and the car stops late. Rule: *get a fresh
+- **Fix it — The spongy brake pedal.** The pedal sinks and the car stops late. Habit: *get a fresh
   view* — an old mechanic's question unlocks the clue (the hose was replaced last week). Root cause:
   air in the line; bleed it. Red herrings: new pads, top up fluid, bigger discs.
 - **Machine Hall:** Hydraulic bottle jack (pump, ram, check valves, release valve, reservoir).
@@ -169,7 +170,7 @@ everything numeric is computed live in the sandbox from simple, honest models.
   watch the stand shake and peak at one speed (resonance); balance it with a counterweight; slide
   masses in and out to change how hard it is to spin up and how long it coasts.
 - **Fix it — The walking washing machine.** A brand-new machine shakes and walks across the floor
-  at full spin. Rule: *check the plug* — the transport bolts are still in. Red herrings: new dampers,
+  at full spin. Habit: *check the plug* — the transport bolts are still in. Red herrings: new dampers,
   levelling the feet, a slightly unbalanced load.
 - **Machine Hall:** Flywheel and clutch (flywheel, friction disc, pressure plate, release bearing).
 
@@ -184,7 +185,7 @@ everything numeric is computed live in the sandbox from simple, honest models.
 - **Play — Heat lab.** *Expand:* heat and cool a rail between two walls, pick the gap, watch it buckle
   if you guess wrong; a bimetal strip curls. *Engine:* a cut-away four-stroke you can crank by hand or
   run in slow motion — intake, squeeze, bang, blow — with temperature and pressure live.
-- **Fix it — The car that overheats in traffic.** Fine on the motorway, boils in town. Rule: *if you
+- **Fix it — The car that overheats in traffic.** Fine on the motorway, boils in town. Habit: *if you
   didn't fix it, it ain't fixed* — topping up coolant seems to help on the motorway test, but the
   traffic test proves it's not fixed. Root cause: the radiator fan doesn't run (blown fuse).
 - **Machine Hall:** Single-cylinder four-stroke engine (head, valves, cam, piston, rod, crank) — runs and explodes.

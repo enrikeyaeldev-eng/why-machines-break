@@ -1,8 +1,8 @@
 # Why Machines Break
 
 An interactive mechanical-engineering course for beginners: nine laws of machines, each learned in a
-15-minute session (Story → Play → Fix it → Lock it in), modelled on David Agans' *Debugging: The 9
-Indispensable Rules*. Static web app (Vite + TypeScript + Three.js), installable and offline-capable
+15-minute session (Story → Play → Fix it → Lock it in); the fix-it method is inspired by David J.
+Agans' book *Debugging*. Every law lists its sources in the app. Static web app (Vite + TypeScript + Three.js), installable and offline-capable
 (PWA), English/Spanish, progress saved in `localStorage`. No backend.
 
 The curriculum is in [CURRICULUM.md](CURRICULUM.md).

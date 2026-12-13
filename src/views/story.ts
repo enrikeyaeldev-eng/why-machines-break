@@ -6,6 +6,7 @@ import { S } from '../core/strings';
 import type { StoryBeat } from '../core/types';
 import type { LawMeta } from '../laws/registry';
 import { nextStepLabel } from '../ui/shell';
+import { storySources } from '../ui/sources';
 
 export default async function story(container: HTMLElement, meta: LawMeta) {
   const c = (await meta.load!.content()).default;
@@ -38,6 +39,8 @@ export default async function story(container: HTMLElement, meta: LawMeta) {
         ...(b.body ? [h('p', null, tr(b.body))] : []),
         h('p', { style: { color: 'var(--accent2)', fontWeight: '650' } }, `“${tr(meta.mnemonic)}”`),
       );
+      const src = storySources(c.sources);
+      if (src) el.appendChild(src);
       return el;
     }
     if (b.kicker) el.appendChild(h('div', { class: 'kicker' }, tr(b.kicker)));
@@ -58,7 +61,7 @@ export default async function story(container: HTMLElement, meta: LawMeta) {
     const metaRow = h('div', { class: 'story-meta' }, h('span', null, tr(c.storyWhere)), h('span', null, `${i + 1}/${beats.length}`));
     const be = beatEl(b);
     be.addEventListener('click', (e) => {
-      if ((e.target as HTMLElement).closest('button,a')) return;
+      if ((e.target as HTMLElement).closest('button,a,details')) return;
       const r = be.getBoundingClientRect();
       go((e as MouseEvent).clientX - r.left > r.width * 0.35 ? 1 : -1);
     });

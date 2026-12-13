@@ -2,7 +2,6 @@ import { h, modal, vibrate, toast } from '../core/dom';
 import { tr, l, fmt, type L } from '../core/i18n';
 import { navigate } from '../core/router';
 import { lawProg, markStep, save, stepDone } from '../core/store';
-import { RULES } from '../core/strings';
 import type { LawMeta } from '../laws/registry';
 import type { FixChange, FixResult, FixState } from '../laws/types';
 import { nextStepLabel, threeLayout } from '../ui/shell';
@@ -11,11 +10,10 @@ const T = {
   test: l('▶ Test', '▶ Probar'),
   look: l('Inspect', 'Inspeccionar'),
   change: l('Change', 'Cambiar'),
-  rule: l('Debug rule {n}', 'Regla {n}'),
   system: l('How it should work', 'Cómo debería funcionar'),
   notes: l('What you found', 'Lo que encontraste'),
   noNotes: l('Nothing inspected yet. Tap a part of the machine, or use Inspect.', 'Aún no has inspeccionado nada. Toca una pieza de la máquina o usa Inspeccionar.'),
-  log: l('Audit trail', 'Registro'),
+  log: l('Notebook', 'Cuaderno'),
   noLog: l('No tests yet. Start by making it fail: press Test.', 'Aún no hay pruebas. Empieza por hacer que falle: pulsa Probar.'),
   pickTest: l('Which test?', '¿Qué prueba?'),
   pickChange: l('Change ONE thing', 'Cambia UNA sola cosa'),
@@ -37,7 +35,9 @@ const T = {
   fail: l('FAIL', 'FALLA'),
   start: l('Press ▶ Test to see the problem. Tap parts to inspect them.', 'Pulsa ▶ Probar para ver el problema. Toca las piezas para inspeccionarlas.'),
   reset: l('Reset machine', 'Restablecer la máquina'),
-  fresh: l('Get a fresh view', 'Busca otra mirada'),
+  fresh: l('Ask for a second opinion', 'Pide una segunda opinión'),
+  lesson: l('What this case teaches', 'Lo que enseña este caso'),
+  methodH: l('How to fix a broken machine', 'Cómo arreglar una máquina rota'),
 };
 
 export default async function fix(container: HTMLElement, meta: LawMeta) {
@@ -82,15 +82,19 @@ export default async function fix(container: HTMLElement, meta: LawMeta) {
   let hiTimer = 0;
 
   // ---------- sheet ----------
-  const rule = RULES[def.rule - 1];
-  const ruleChip = h(
+  const STEPS = [
+    l('Watch it fail', 'Míralo fallar'),
+    l('Inspect', 'Inspecciona'),
+    l('Change one thing', 'Cambia una cosa'),
+    l('Test it again', 'Vuelve a probar'),
+  ];
+  const method = h(
     'button',
-    { class: 'rule-chip', type: 'button', onclick: () => showRule() },
-    h('span', { class: 'rule-n' }, fmt(tr(T.rule), { n: def.rule })),
-    h('span', null, h('b', null, tr(rule.name)), ' — ', tr(def.ruleHow)),
+    { class: 'method', type: 'button', onclick: () => showMethod(), 'aria-label': tr(T.methodH) },
+    STEPS.map((st, i) => h('span', { class: 'method-step' }, h('b', null, String(i + 1)), tr(st))),
   );
   const symptom = h('div', { class: 'symptom' }, `“${tr(def.symptom)}”`, h('span', { class: 'who' }, `— ${tr(def.who)} · ${tr(def.machine)}`));
-  const sys = h('details', { class: 'sys', open: def.rule === 1 }, h('summary', null, tr(T.system)), h('div', { class: 'system-card' }, tr(def.system)));
+  const sys = h('details', { class: 'sys', open: meta.n === 1 }, h('summary', null, tr(T.system)), h('div', { class: 'system-card' }, tr(def.system)));
   const notes = h('div', { class: 'notes' }, h('div', { class: 'empty' }, tr(T.noNotes)));
   const log = h('div', { class: 'log' });
   if (def.history?.length) {
@@ -104,7 +108,7 @@ export default async function fix(container: HTMLElement, meta: LawMeta) {
     : null;
   ui.body.append(
     banner,
-    ruleChip,
+    method,
     symptom,
     sys,
     ...(freshBtn ? [freshBtn] : []),
@@ -138,15 +142,21 @@ export default async function fix(container: HTMLElement, meta: LawMeta) {
     [testBtn, lookBtn, changeBtn].forEach((x) => ((x as HTMLButtonElement).disabled = b));
   }
 
-  function showRule() {
+  function showMethod() {
     const close = modal(
       h(
         'div',
         null,
-        h('div', { class: 'kicker', style: { color: 'var(--violet)' } }, fmt(tr(T.rule), { n: def.rule }) + ' · David J. Agans'),
-        h('h2', null, tr(rule.name)),
-        h('p', null, tr(rule.short)),
-        h('p', { style: { color: 'var(--text)' } }, tr(def.ruleHow)),
+        h('h2', null, tr(T.methodH)),
+        h(
+          'ol',
+          { class: 'method-list' },
+          h('li', null, tr(l('Watch it fail. Run the test that shows the problem, so you know exactly what “broken” looks like before you touch anything.', 'Míralo fallar. Haz la prueba que muestra el problema, para saber exactamente cómo se ve “roto” antes de tocar nada.'))),
+          h('li', null, tr(l('Inspect. Look at the parts and compare what you find with how the machine should work. Write down what is odd.', 'Inspecciona. Mira las piezas y compara lo que encuentras con cómo debería funcionar la máquina. Anota lo raro.'))),
+          h('li', null, tr(l('Change one thing, and say why you think it will help. If you change two things at once, you won’t know which one mattered.', 'Cambia una cosa y di por qué crees que ayudará. Si cambias dos a la vez, no sabrás cuál importó.'))),
+          h('li', null, tr(l('Test it again, the same way it failed. Only that test can tell you it is really fixed.', 'Vuelve a probar, igual que cuando falló. Solo esa prueba puede decirte que de verdad está arreglado.'))),
+        ),
+        h('p', { class: 'muted', style: { fontSize: '13px' } }, tr(l('This way of working is inspired by David J. Agans’ book “Debugging” (2002).', 'Esta forma de trabajar está inspirada en el libro “Debugging” de David J. Agans (2002).'))),
         h('div', { class: 'btn-row' }, h('button', { class: 'btn btn-primary', onclick: () => close() }, 'OK')),
       ),
     );
@@ -432,8 +442,8 @@ export default async function fix(container: HTMLElement, meta: LawMeta) {
         correct ? h('h3', null, tr(T.realCause)) : null,
         correct ? h('p', null, tr(correct.text)) : null,
         mine && correct && mine.id !== correct.id ? h('p', { class: 'muted' }, `${tr(T.yourHyp)}: ${tr(mine.text)}`) : null,
-        h('h3', null, fmt(tr(T.rule), { n: def.rule }) + ' · ' + tr(rule.name)),
-        h('p', null, tr(def.ruleHow)),
+        def.lesson ? h('h3', null, tr(T.lesson)) : null,
+        def.lesson ? h('p', null, tr(def.lesson)) : null,
         h('p', { class: 'muted', style: { fontSize: '13px' } }, fmt(tr(T.stats), { t: tests, c: changes, i: lookedFirst })),
         h(
           'div',

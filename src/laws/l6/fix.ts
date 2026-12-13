@@ -33,10 +33,9 @@ const def: FixDef = {
     'Full throttle, the engine screams, but the kart crawls: about 25 km/h when it used to do 45. And after a few laps it smells of burning. I think the engine is tired. Should I buy a bigger one?',
     'A fondo, el motor grita pero el kart se arrastra: unos 25 km/h cuando antes hacía 45. Y después de unas vueltas huele a quemado. Creo que el motor está cansado. ¿Le compro uno más grande?',
   ),
-  rule: 4,
-  ruleHow: l(
-    'Don’t check every part one by one. Measure the speed halfway along the drive: if it’s already too low there, the fault is upstream; if it’s right, it’s downstream. Each measurement cuts the search in half.',
-    'No revises cada pieza una por una. Mide la velocidad a mitad de la transmisión: si ya es baja ahí, la falla está antes; si está bien, está después. Cada medición parte la búsqueda por la mitad.',
+  lesson: l(
+    'You don’t have to check every part one by one. Measure halfway along the drive: if the speed is already too low there, the fault is before that point; if it’s right, the fault is after it. Each measurement cuts the search in half.',
+    'No hace falta revisar cada pieza una por una. Mide a mitad de la transmisión: si la velocidad ya es baja ahí, la falla está antes de ese punto; si está bien, está después. Cada medición parte la búsqueda por la mitad.',
   ),
   system: l(
     'The engine spins a small pulley. A rubber belt carries the motion to a bigger pulley that turns 1.4× slower. That pulley turns a small sprocket, and a chain drives a big sprocket on the rear axle, 3× slower again. Engine 3,600 rpm → pulley 2,571 rpm → axle 857 rpm → about 45 km/h. The belt drives only by friction: its tension squeezes it onto the pulleys.',

@@ -6,6 +6,7 @@ import { S } from '../core/strings';
 import type { LawMeta } from '../laws/registry';
 import { available, law } from '../laws/registry';
 import { runQuiz } from '../ui/quiz';
+import { sourcesCard } from '../ui/sources';
 
 export default async function lock(container: HTMLElement, meta: LawMeta) {
   const c = (await meta.load!.content()).default;
@@ -66,6 +67,10 @@ export default async function lock(container: HTMLElement, meta: LawMeta) {
     },
   });
 
+  // 4. Sources, always last on the page.
+  const srcCard = sourcesCard(c.sources);
+  page.appendChild(srcCard);
+
   function showUnlock() {
     const nextLaw = law(meta.n + 1);
     const all = doneCount() === 9;
@@ -87,7 +92,7 @@ export default async function lock(container: HTMLElement, meta: LawMeta) {
             : h('button', { class: 'btn btn-block', onclick: () => navigate('/') }, tr(S.home)),
       ),
     );
-    page.appendChild(box);
+    page.insertBefore(box, srcCard);
     box.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 

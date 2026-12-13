@@ -163,6 +163,6 @@ const REVIEW_SUB = {
   es: 'Las preguntas vuelven, espaciadas, para que se te queden.',
 };
 const FOOT = {
-  en: 'Teaching approach inspired by David J. Agans, “Debugging: The 9 Indispensable Rules for Finding Even the Most Elusive Software and Hardware Problems”. Works offline once loaded; progress stays on this device.',
-  es: 'Enfoque inspirado en el libro de David J. Agans “Debugging: The 9 Indispensable Rules for Finding Even the Most Elusive Software and Hardware Problems”. Funciona sin conexión una vez cargado; tu progreso se guarda en este dispositivo.',
+  en: 'The fix-it method is inspired by David J. Agans’ book “Debugging” (2002). Works offline once loaded; progress stays on this device.',
+  es: 'El método para arreglar máquinas está inspirado en el libro “Debugging” de David J. Agans (2002). Funciona sin conexión una vez cargado; tu progreso se guarda en este dispositivo.',
 };

@@ -4,25 +4,29 @@ import { diagram, sliderVisual } from '../common';
 
 /** A jackscrew: a motor turns the screw, the nut rides up and down and tilts the tail. */
 const jackSvg = (en: boolean) => {
-  const threads = Array.from({ length: 14 }, (_, i) => `<line x1="92" y1="${44 + i * 9}" x2="112" y2="${50 + i * 9}" stroke="#5e6772" stroke-width="2"/>`).join('');
-  return `<svg viewBox="0 0 320 200" role="img" aria-label="${en ? 'Jackscrew moving the tail' : 'Tornillo sinfín moviendo la cola'}">
+  const threads = Array.from({ length: 14 }, (_, i) => `<line x1="100" y1="${54 + i * 9}" x2="120" y2="${60 + i * 9}" stroke="#5e6772" stroke-width="2"/>`).join('');
+  return `<svg viewBox="0 0 320 200" role="img" aria-label="${en ? 'Jackscrew turning in a fixed nut and tilting the tail wing' : 'Tornillo sinfín girando en una tuerca fija e inclinando el ala de la cola'}">
   <defs><marker id="ar6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffc21a"/></marker></defs>
-  <rect x="92" y="40" width="20" height="132" rx="3" fill="#c7ced6"/>
+  <path d="M8 196 L8 92 L40 70 L62 70 L62 196 Z" fill="#2b3240"/>
+  <text x="35" y="186" text-anchor="middle" fill="#9ba7b6" font-size="11">${en ? 'tail fin' : 'deriva'}</text>
+  <rect x="62" y="128" width="26" height="8" fill="#6c7787"/>
+  <rect x="100" y="50" width="20" height="132" rx="3" fill="#c7ced6"/>
   ${threads}
-  <rect x="78" y="84" width="48" height="26" rx="4" fill="#d9a441"/>
-  <text x="70" y="101" text-anchor="end" fill="#d9a441" font-size="12" font-weight="700">${en ? 'nut' : 'tuerca'}</text>
-  <rect x="80" y="172" width="44" height="22" rx="4" fill="#3b424b"/>
-  <text x="70" y="188" text-anchor="end" fill="#9ba7b6" font-size="11">${en ? 'motor' : 'motor'}</text>
-  <path d="M136 186 a10 6 0 1 0 -4 -10" fill="none" stroke="#ffc21a" stroke-width="2.5" marker-end="url(#ar6)"/>
-  <line x1="126" y1="97" x2="214" y2="72" stroke="#9ba7b6" stroke-width="3"/>
-  <path d="M200 66 L304 44 L304 58 L206 84 Z" fill="#3fa7ff"/>
-  <circle cx="214" cy="74" r="5" fill="#edf1f6"/>
-  <text x="256" y="92" text-anchor="middle" fill="#3fa7ff" font-size="12" font-weight="700">${en ? 'tail' : 'cola'}</text>
-  <path d="M148 60 v-26" stroke="#ffc21a" stroke-width="2.5" marker-end="url(#ar6)"/>
-  <path d="M148 128 v26" stroke="#ffc21a" stroke-width="2.5" marker-end="url(#ar6)"/>
-  <text x="160" y="140" fill="#ffc21a" font-size="11">${en ? 'nut climbs' : 'la tuerca'}</text>
-  <text x="160" y="154" fill="#ffc21a" font-size="11">${en ? 'the thread' : 'sube por la rosca'}</text>
-  <text x="160" y="28" fill="#edf1f6" font-size="12" font-weight="700">${en ? 'friction holds it there' : 'la fricción la mantiene ahí'}</text>
+  <rect x="86" y="120" width="48" height="26" rx="4" fill="#d9a441"/>
+  <text x="142" y="131" fill="#d9a441" font-size="12" font-weight="700">${en ? 'nut' : 'tuerca'}</text>
+  <text x="142" y="145" fill="#d9a441" font-size="11">${en ? '(fixed)' : '(fija)'}</text>
+  <rect x="88" y="28" width="44" height="22" rx="4" fill="#3b424b"/>
+  <text x="84" y="43" text-anchor="end" fill="#9ba7b6" font-size="11">${en ? 'motor' : 'motor'}</text>
+  <path d="M96 22 a14 6 0 1 0 26 0" fill="none" stroke="#ffc21a" stroke-width="2.5" marker-end="url(#ar6)"/>
+  <path d="M132 32 L306 14 L306 28 L132 48 Z" fill="#3fa7ff"/>
+  <circle cx="284" cy="21" r="5" fill="#edf1f6"/>
+  <text x="236" y="52" text-anchor="middle" fill="#3fa7ff" font-size="12" font-weight="700">${en ? 'tail wing' : 'ala de la cola'}</text>
+  <path d="M214 118 v-24" stroke="#ffc21a" stroke-width="2.5" marker-end="url(#ar6)"/>
+  <path d="M214 148 v24" stroke="#ffc21a" stroke-width="2.5" marker-end="url(#ar6)"/>
+  <text x="226" y="128" fill="#ffc21a" font-size="11">${en ? 'screw climbs' : 'el tornillo'}</text>
+  <text x="226" y="142" fill="#ffc21a" font-size="11">${en ? 'or sinks' : 'sube o baja'}</text>
+  <text x="150" y="76" fill="#edf1f6" font-size="12" font-weight="700">${en ? 'friction in the thread' : 'la fricción en la rosca'}</text>
+  <text x="150" y="91" fill="#edf1f6" font-size="12" font-weight="700">${en ? 'holds it in place' : 'lo mantiene en su sitio'}</text>
 </svg>`;
 };
 
@@ -66,11 +70,11 @@ const content: LawContent = {
   story: [
     {
       kind: 'text',
-      kicker: l('Pacific Ocean, 31 January 2000', 'Océano Pacífico, 31 de enero de 2000'),
-      title: l('A tail that wouldn’t move', 'Una cola que no se movía'),
+      kicker: l('Off California, 31 January 2000', 'Frente a California, 31 de enero de 2000'),
+      title: l('The tail that wouldn’t move', 'La cola que no se movía'),
       body: l(
-        'Alaska Airlines Flight 261 was flying from Mexico to San Francisco when the part that tilts its tail jammed. Hours later, near Los Angeles, the crew tried to free it. Something inside gave way, and the airliner dived into the sea. All 88 people on board died.',
-        'El vuelo 261 de Alaska Airlines iba de México a San Francisco cuando se trabó la pieza que inclina su cola. Horas después, cerca de Los Ángeles, la tripulación intentó liberarla. Algo cedió por dentro y el avión cayó en picada al mar. Murieron las 88 personas a bordo.',
+        'Alaska Airlines Flight 261 was flying from Puerto Vallarta, Mexico, to San Francisco when the mechanism that tilts the small wing on its tail jammed. That little wing keeps the nose at the right angle. The pilots fought the problem for at least half an hour and turned towards Los Angeles to land. Then something inside the tail gave way, and the plane dived into the Pacific Ocean. All 88 people on board died.',
+        'El vuelo 261 de Alaska Airlines iba de Puerto Vallarta, en México, a San Francisco cuando se trabó el mecanismo que inclina el ala pequeña de su cola. Esa ala pequeña mantiene la nariz en el ángulo correcto. Los pilotos lucharon con el problema al menos media hora y pusieron rumbo a Los Ángeles para aterrizar. Entonces algo cedió dentro de la cola, y el avión cayó en picada al océano Pacífico. Murieron las 88 personas a bordo.',
       ),
     },
     diagram(
@@ -78,29 +82,29 @@ const content: LawContent = {
         kicker: l('How the tail moves', 'Cómo se mueve la cola'),
         title: l('A screw and a nut', 'Un tornillo y una tuerca'),
         caption: l(
-          'A motor turns a long screw, the jackscrew. A nut rides up and down it and tilts the tail. Friction in the thread is what keeps the nut from sliding back down under the huge air load: the screw holds because it grips.',
-          'Un motor hace girar un tornillo largo, el tornillo sinfín. Una tuerca sube y baja por él e inclina la cola. La fricción en la rosca es lo que impide que la tuerca se deslice hacia abajo con la enorme carga del aire: el tornillo sujeta porque agarra.',
+          'A motor turns a long steel screw, the jackscrew, inside a nut made of a softer metal. The nut is fixed, so as the screw turns, it climbs or sinks and tilts the tail wing. The air pushes hard on that wing, but the screw doesn’t slip back, because friction in the thread holds it. Here, friction is the tool.',
+          'Un motor hace girar un largo tornillo de acero, el tornillo sinfín, dentro de una tuerca de un metal más blando. La tuerca está fija, así que al girar el tornillo sube o baja e inclina el ala de la cola. El aire empuja con fuerza esa ala, pero el tornillo no se devuelve, porque la fricción en la rosca lo sujeta. Aquí la fricción es la herramienta.',
         ),
       },
       jackSvg,
     ),
     {
       kind: 'stat',
-      kicker: l('Between greasings', 'Entre un engrase y otro'),
-      stat: '8',
-      statUnit: l('months', 'meses'),
+      kicker: l('Before the last flight', 'Antes del último vuelo'),
+      stat: '90%',
+      statUnit: l('of the nut’s thread gone', 'de la rosca de la tuerca, perdida'),
       body: l(
-        'But the same thread also slides every time the tail moves, so it must be greased. Over the years the time between greasings had been stretched to about 8 months. Without enough grease, metal rubbed on metal, and friction wore the nut’s thread away a little on every flight.',
-        'Pero esa misma rosca también se desliza cada vez que la cola se mueve, así que hay que engrasarla. Con los años, el tiempo entre engrases se había estirado a unos 8 meses. Sin grasa suficiente, el metal rozaba contra el metal y la fricción gastaba la rosca de la tuerca un poco en cada vuelo.',
+        'The same thread also slides every time the tail moves, so it has to be greased; otherwise metal rubs on metal and wears away. Alaska greased it every 2,500 flight hours, about every eight months, while some airlines did it every 500 hours. By the day of the crash, about 90% of the nut’s thread was already gone.',
+        'Esa misma rosca también se desliza cada vez que la cola se mueve, así que hay que engrasarla; si no, el metal roza contra el metal y se gasta. Alaska la engrasaba cada 2500 horas de vuelo, unos ocho meses, mientras algunas aerolíneas lo hacían cada 500 horas. El día del accidente, cerca del 90 % de la rosca de la tuerca ya no estaba.',
       ),
     },
     {
       kind: 'text',
-      kicker: l('The wreckage', 'Los restos'),
+      kicker: l('On the sea floor', 'En el fondo del mar'),
       title: l('A spiral of metal', 'Una espiral de metal'),
       body: l(
-        'Investigators raised the jackscrew from the sea floor. Wrapped around it, like a metal spring, was the thread of the nut: worn thin and torn off. There was almost no grease left on it.',
-        'Los investigadores sacaron el tornillo sinfín del fondo del mar. Enrollada a su alrededor, como un resorte de metal, estaba la rosca de la tuerca: gastada y arrancada. Casi no le quedaba grasa.',
+        'Investigators raised the jackscrew from the sea floor. Wrapped around it like a coiled wire was the thread of the nut, worn thin and finally stripped off. There was no working grease left on it. Friction had done two jobs: holding the tail, and slowly eating the part that held it.',
+        'Los investigadores sacaron el tornillo sinfín del fondo del mar. Enrollada a su alrededor como un alambre en espiral estaba la rosca de la tuerca, gastada hasta quedar fina y finalmente arrancada. No le quedaba grasa que sirviera. La fricción había hecho dos trabajos: sujetar la cola y, poco a poco, comerse la pieza que la sujetaba.',
       ),
     },
     diagram(
@@ -108,8 +112,8 @@ const content: LawContent = {
         kicker: l('The idea', 'La idea'),
         title: l('Enemy and tool', 'Enemiga y herramienta'),
         caption: l(
-          'Wherever things slide, friction turns motion into heat and wear, so we fight it with oil, grease and rolling balls. But friction is also what holds a bolt tight, stops a car and drives a belt. The jackscrew needed both: grip in the thread, and grease so the grip didn’t eat it.',
-          'Donde algo se desliza, la fricción convierte el movimiento en calor y desgaste, así que la combatimos con aceite, grasa y bolas que ruedan. Pero la fricción también es lo que mantiene apretado un tornillo, detiene un auto y mueve una correa. El tornillo sinfín necesitaba las dos: agarre en la rosca, y grasa para que ese agarre no se la comiera.',
+          'Wherever parts slide, friction turns motion into heat and wear, so we fight it with oil, grease and rolling balls. But friction is also what keeps a bolt tight, stops a car and lets a belt drive a wheel. The jackscrew needed both at once: grip in the thread, and grease so that the grip didn’t wear it away.',
+          'Donde las piezas se deslizan, la fricción convierte el movimiento en calor y desgaste, así que la combatimos con aceite, grasa y bolas que ruedan. Pero la fricción también mantiene apretado un tornillo, detiene un auto y deja que una correa mueva una rueda. El tornillo sinfín necesitaba las dos cosas a la vez: agarre en la rosca, y grasa para que ese agarre no la gastara.',
         ),
       },
       bothSvg,
@@ -117,8 +121,8 @@ const content: LawContent = {
     {
       kind: 'law',
       body: l(
-        'Friction is the force that resists sliding. Where parts move, it eats energy and wears them away: fight it with lubricant and bearings. Where parts must hold, it’s the hero: bolts, brakes and belts all work by friction. Know which one you want.',
-        'La fricción es la fuerza que se opone al deslizamiento. Donde las piezas se mueven, se come la energía y las desgasta: combátela con lubricante y rodamientos. Donde las piezas deben sujetar, es la heroína: tornillos, frenos y correas funcionan por fricción. Sabe cuál quieres.',
+        'Friction is the force that resists sliding. Where parts move against each other, it wastes energy as heat and wears them away, so fight it with lubricant and bearings. Where parts must hold, it’s the hero: bolts, brakes and belts all work by friction. For every contact, ask which one you want: slide or grip?',
+        'La fricción es la fuerza que se opone al deslizamiento. Donde las piezas se mueven una contra otra, desperdicia energía en calor y las desgasta, así que combátela con lubricante y rodamientos. Donde las piezas deben sujetar, es la heroína: tornillos, frenos y correas funcionan por fricción. En cada contacto, pregúntate qué quieres: ¿que deslice o que agarre?',
       ),
     },
   ],
@@ -169,6 +173,16 @@ const content: LawContent = {
       ),
     },
   ],
+  sources: [
+    { kind: 'story', title: 'Aircraft Accident Report NTSB/AAR-02/01: Alaska Airlines Flight 261 (archived copy)', site: 'National Transportation Safety Board', url: 'https://webarchive.library.unt.edu/eot2008/20090118102036/http://ntsb.gov/publictn/2002/AAR0201.htm' },
+    { kind: 'story', title: 'Alaska Airlines Flight 261', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Alaska_Airlines_Flight_261' },
+    { kind: 'story', title: 'Many airlines lubricated jackscrews more often than Alaska', site: 'The Seattle Times', url: 'https://archive.seattletimes.com/archive/20000220/4005839/many-airlines-lubricated-jackscrews-more-often-than-alaska' },
+    { kind: 'story', title: 'Lack of grease caused plane crash', site: 'CBS News', url: 'https://www.cbsnews.com/news/lack-of-grease-caused-plane-crash/' },
+    { kind: 'science', title: '5.1 Friction', site: 'OpenStax College Physics', url: 'https://openstax.org/books/college-physics/pages/5-1-friction' },
+    { kind: 'science', title: 'Leadscrew (self-locking screws)', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Leadscrew' },
+    { kind: 'science', title: 'Rolling-element bearing', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Rolling-element_bearing' },
+    { kind: 'science', title: 'Belt (mechanical)', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Belt_(mechanical)' },
+  ],
   formula: {
     visual: (host) =>
       sliderVisual(host, {
@@ -215,8 +229,8 @@ const content: LawContent = {
       { sym: 'N', text: l('the force pressing the surfaces together, in newtons.', 'la fuerza que aprieta las superficies entre sí, en newtons.'), color: 'var(--blue)' },
     ],
     reading: l(
-      'Grip comes from two things only: how hard the surfaces are pressed together, and how grippy the pair is. Oil lowers μ where you want things to slide; clamping harder raises N where you want them to hold.',
-      'El agarre depende solo de dos cosas: cuánto se aprietan las superficies y qué tan agarrador es el par. El aceite baja μ donde quieres que algo deslice; apretar más sube N donde quieres que sujete.',
+      'The most grip two surfaces can give depends on just two things: how hard they are pressed together (N) and how grippy that pair of materials is (μ). So to make things slide, lower μ with oil or grease; to make them hold, raise N by clamping them harder.',
+      'El máximo agarre que dan dos superficies depende solo de dos cosas: cuánto se aprietan entre sí (N) y qué tan agarrador es ese par de materiales (μ). Así que, para que algo deslice, baja μ con aceite o grasa; para que sujete, sube N apretando más.',
     ),
   },
 };

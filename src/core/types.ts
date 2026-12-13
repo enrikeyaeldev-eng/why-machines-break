@@ -34,10 +34,22 @@ export interface FormulaDef {
   reading: L;
 }
 
+/** A published reference for facts used in a lesson. */
+export interface Source {
+  /** Title of the page or document, as published. */
+  title: string;
+  /** Who published it. */
+  site: string;
+  url: string;
+  /** 'story': the real failure. 'science': the physics and machines in the other parts. */
+  kind: 'story' | 'science';
+}
+
 export interface LawContent {
   storyTitle: L;
   storyWhere: L;
   story: StoryBeat[];
   quiz: Question[];
   formula: FormulaDef;
+  sources: Source[];
 }

@@ -72,20 +72,20 @@ const content: LawContent = {
   story: [
     {
       kind: 'text',
-      kicker: l('Elba, 10 January 1954', 'Elba, 10 de enero de 1954'),
+      kicker: l('Near Elba, 10 January 1954', 'Cerca de Elba, 10 de enero de 1954'),
       title: l('The first jet airliner', 'El primer avión de pasajeros a reacción'),
       body: l(
-        'The de Havilland Comet flew higher and faster than any airliner before it, in a quiet, pressurised cabin. Twenty minutes after leaving Rome, a Comet broke apart in the sky and fell into the sea near the island of Elba. All 35 people on board died. Three months later, another Comet came apart near Naples.',
-        'El de Havilland Comet volaba más alto y más rápido que cualquier avión de pasajeros anterior, con una cabina silenciosa y presurizada. Veinte minutos después de salir de Roma, un Comet se partió en el aire y cayó al mar cerca de la isla de Elba. Murieron las 35 personas a bordo. Tres meses después, otro Comet se desintegró cerca de Nápoles.',
+        'The de Havilland Comet was the world’s first jet airliner. It flew higher and faster than any airliner before it, with a pressurised cabin. About twenty minutes after leaving Rome, one Comet broke apart in the air and fell into the sea near the island of Elba, killing all 35 people on board. Three months later, another Comet broke apart near Naples.',
+        'El de Havilland Comet fue el primer avión de pasajeros a reacción del mundo. Volaba más alto y más rápido que cualquier avión de pasajeros anterior, con la cabina presurizada. Unos veinte minutos después de salir de Roma, un Comet se partió en el aire y cayó al mar cerca de la isla de Elba; murieron las 35 personas a bordo. Tres meses después, otro Comet se partió cerca de Nápoles.',
       ),
     },
     diagram(
       {
-        kicker: l('Pumped up every flight', 'Inflado en cada vuelo'),
-        title: l('A balloon, again and again', 'Un globo, una y otra vez'),
+        kicker: l('Why pressurise?', '¿Por qué presurizar?'),
+        title: l('Pumped up every flight', 'Inflado en cada vuelo'),
         caption: l(
-          'High up, the air is too thin to breathe, so the cabin is pumped up like a balloon on every flight and let down on landing. Investigators put a whole Comet in a giant water tank and pumped it up and down, over and over, one flight’s worth each time.',
-          'Allá arriba el aire es demasiado delgado para respirar, así que la cabina se infla como un globo en cada vuelo y se desinfla al aterrizar. Los investigadores metieron un Comet entero en un tanque de agua gigante y lo inflaron y desinflaron una y otra vez, el equivalente a un vuelo cada vez.',
+          'High up, the air is too thin to breathe, so on every flight the cabin is pumped full of air, like a balloon, and on landing the extra air is let out. To find out what was failing, investigators put a whole Comet in a giant water tank and pumped its cabin up and down again and again, each cycle standing for one flight.',
+          'Allá arriba el aire es demasiado delgado para respirar, así que en cada vuelo la cabina se llena de aire, como un globo, y al aterrizar se deja salir el aire de más. Para averiguar qué fallaba, los investigadores metieron un Comet entero en un tanque de agua gigante e inflaron y desinflaron su cabina una y otra vez; cada ciclo equivalía a un vuelo.',
         ),
       },
       pumpSvg,
@@ -96,19 +96,19 @@ const content: LawContent = {
       get stat() {
         return `≈${num(3000)}`;
       },
-      statUnit: l('flights', 'vuelos'),
+      statUnit: l('pressurisations', 'presurizaciones'),
       body: l(
-        'After about that many pressurisations, real flights plus tank cycles, the test fuselage split open. The crack started at the corner of an opening cut in the skin. The wreckage from Elba told the same story: a crack from the corner of a small roof window for a radio aerial.',
-        'Tras unas tantas presurizaciones, entre vuelos reales y ciclos en el tanque, el fuselaje de prueba se abrió. La grieta empezó en la esquina de una abertura cortada en el revestimiento. Los restos de Elba contaban lo mismo: una grieta desde la esquina de una pequeña ventana en el techo para una antena de radio.',
+        'That’s roughly how many times the test Comet’s cabin had been pumped up, counting its real flights and the tank, when it split open. The crack started at the corner of a window in an emergency exit. The wreckage from Elba showed the same thing: its crack had begun at the corner of a small square window in the roof, made for a radio antenna.',
+        'Esas son, más o menos, las veces que se había inflado la cabina del Comet de prueba, sumando sus vuelos reales y el tanque, cuando se abrió. La grieta empezó en la esquina de una ventana de una salida de emergencia. Los restos de Elba mostraban lo mismo: su grieta había empezado en la esquina de una pequeña ventana cuadrada en el techo, hecha para una antena de radio.',
       ),
     },
     diagram(
       {
-        kicker: l('The idea', 'La idea'),
+        kicker: l('Why corners?', '¿Por qué las esquinas?'),
         title: l('Force flows around holes', 'La fuerza rodea los agujeros'),
         caption: l(
-          'Think of force as lines flowing through the metal. A hole makes the lines squeeze around it. At a round hole they bend gently; at a sharp corner they pile up in one tiny spot, where the metal works several times harder than everywhere else.',
-          'Imagina la fuerza como líneas que fluyen por el metal. Un agujero obliga a las líneas a rodearlo. En un agujero redondo se curvan suavemente; en una esquina viva se amontonan en un punto diminuto, donde el metal trabaja varias veces más que en el resto.',
+          'Picture the force in the metal skin as lines flowing through it. A hole forces the lines to go around it. At a round hole they curve gently and spread out; at a sharp corner they crowd into one tiny spot, so the metal there works several times harder than the rest of the skin.',
+          'Imagina la fuerza en el revestimiento de metal como líneas que fluyen por él. Un agujero obliga a las líneas a rodearlo. En un agujero redondo se curvan suavemente y se reparten; en una esquina viva se amontonan en un punto diminuto, así que el metal ahí trabaja varias veces más que el resto.',
         ),
       },
       flowSvg,
@@ -116,17 +116,17 @@ const content: LawContent = {
     {
       kind: 'text',
       kicker: l('Fatigue', 'Fatiga'),
-      title: l('A tiny bit, every flight', 'Un poquito en cada vuelo'),
+      title: l('A little damage every flight', 'Un poco de daño en cada vuelo'),
       body: l(
-        'No single flight was too much for the metal. But at the corners, every pressurisation stretched it a little past what it could take forever. A crack too small to see grew one tiny step each flight, until the skin let go. Small loads, repeated thousands of times: that’s fatigue.',
-        'Ningún vuelo por sí solo era demasiado para el metal. Pero en las esquinas, cada presurización lo estiraba un poco más de lo que podía aguantar para siempre. Una grieta demasiado pequeña para verse crecía un pasito en cada vuelo, hasta que el revestimiento cedió. Cargas pequeñas, repetidas miles de veces: eso es fatiga.',
+        'No single flight was too much for the metal. But at those corners, every pumping-up stretched it a little more than it could take forever. So a crack too small to see began there and grew a tiny step with each flight, until the skin tore open. Damage from small loads repeated thousands of times is called fatigue.',
+        'Ningún vuelo por sí solo era demasiado para el metal. Pero en esas esquinas, cada inflado lo estiraba un poco más de lo que podía aguantar para siempre. Así que ahí nació una grieta demasiado pequeña para verse, que creció un pasito en cada vuelo hasta que el revestimiento se rasgó. El daño de cargas pequeñas repetidas miles de veces se llama fatiga.',
       ),
     },
     {
       kind: 'law',
       body: l(
-        'Every part has a weakest point, and it’s almost always a sharp corner, a hole, a notch or a scratch, where force crowds together. Repeat a load enough times and a crack starts there. That’s why every airliner window since has rounded corners.',
-        'Toda pieza tiene un punto más débil, y casi siempre es una esquina viva, un agujero, una muesca o un rayón, donde la fuerza se amontona. Repite una carga suficientes veces y ahí nace una grieta. Por eso todas las ventanas de avión desde entonces tienen esquinas redondeadas.',
+        'A part doesn’t fail everywhere at once. It fails at its weakest point, which is almost always where force crowds together: a sharp corner, a hole, a notch or a scratch. Repeat a load there enough times and a fatigue crack starts. That’s why openings in an airliner’s cabin have rounded corners and thicker metal around their edges.',
+        'Una pieza no falla en todas partes a la vez. Falla en su punto más débil, que casi siempre está donde la fuerza se amontona: una esquina viva, un agujero, una muesca o un rayón. Repite una carga ahí suficientes veces y nace una grieta por fatiga. Por eso las aberturas de la cabina de un avión tienen esquinas redondeadas y metal más grueso alrededor.',
       ),
     },
   ],
@@ -171,6 +171,16 @@ const content: LawContent = {
         'Fatiga: cargas pequeñas repetidas muchas veces hacen crecer una grieta de a pasitos, casi siempre desde una esquina, un agujero o un rayón.',
       ),
     },
+  ],
+  sources: [
+    { kind: 'story', title: 'BOAC Flight 781', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/BOAC_Flight_781' },
+    { kind: 'story', title: 'South African Airways Flight 201', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/South_African_Airways_Flight_201' },
+    { kind: 'story', title: 'De Havilland DH-106 Comet 1', site: 'FAA Lessons Learned', url: 'https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV' },
+    { kind: 'story', title: 'Section of upper fuselage of Comet G-ALYP showing fatigue cracks', site: 'Science Museum Group', url: 'https://collection.sciencemuseumgroup.org.uk/objects/co202453' },
+    { kind: 'story', title: 'Common Comet Misconceptions and Collaborative Contribution to Safety', site: 'Aerossurance', url: 'https://aerossurance.com/safety-management/comet-misconceptions/' },
+    { kind: 'science', title: 'Stress concentration', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Stress_concentration' },
+    { kind: 'science', title: 'Fatigue (material)', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Fatigue_(material)' },
+    { kind: 'science', title: 'Fillet (mechanics)', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Fillet_(mechanics)' },
   ],
   formula: {
     visual: (host) =>
@@ -239,8 +249,8 @@ const content: LawContent = {
       { sym: 'σavg', text: l('the average stress in the part, away from the hole, in MPa.', 'el esfuerzo promedio en la pieza, lejos del agujero, en MPa.'), color: 'var(--blue)' },
     ],
     reading: l(
-      'Cracks don’t care about the average. They start where the stress peaks, and a sharp corner can multiply it six times or more. Round it off and the same part lasts forever.',
-      'A las grietas no les importa el promedio. Nacen donde el esfuerzo es máximo, y una esquina viva puede multiplicarlo por seis o más. Redondéala y la misma pieza dura para siempre.',
+      'Cracks don’t care about the average stress. They start where the stress peaks, and the shape decides how high that peak is: about 3 times the average at a round hole, 6 or more at a sharp corner. So rounding off a corner can make the same part last far longer.',
+      'A las grietas no les importa el esfuerzo promedio. Nacen donde el esfuerzo es máximo, y la forma decide cuán alto es ese pico: unas 3 veces el promedio en un agujero redondo, 6 o más en una esquina viva. Así que redondear una esquina puede hacer que la misma pieza dure muchísimo más.',
     ),
   },
 };

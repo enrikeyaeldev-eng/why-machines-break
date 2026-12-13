@@ -35,10 +35,9 @@ const def: FixDef = {
     'My new footbridge sags and bounces like a trampoline when my friends and I cross. My neighbour says: add beams, thicker boards, tighten everything and paint it. Where do I even start?',
     'Mi puente nuevo se hunde y rebota como una cama elástica cuando cruzamos con mis amigos. Mi vecino dice: más vigas, tablas más gruesas, ajustar todo y pintarlo. ¿Por dónde empiezo?',
   ),
-  rule: 5,
-  ruleHow: l(
-    'If you change four things at once you’ll never know which one mattered, or which one made it worse. Change one, test, write it down.',
-    'Si cambias cuatro a la vez nunca sabrás cuál importó, ni cuál lo empeoró. Cambia una, prueba, anótalo.',
+  lesson: l(
+    'If you change four things at once, you never learn which one mattered, or whether one of them made it worse. Change one thing, test it and write down what happened. Then you know exactly what fixed it.',
+    'Si cambias cuatro cosas a la vez, nunca sabrás cuál importó, ni si alguna lo empeoró. Cambia una sola cosa, pruébala y anota qué pasó. Así sabrás exactamente qué lo arregló.',
   ),
   system: l(
     'The deck boards rest on long beams that span the 4 m stream. All the weight of the people goes into bending those beams. A footbridge should sag no more than 1/250 of its span: 16 mm here.',

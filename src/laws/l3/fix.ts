@@ -41,10 +41,9 @@ const def: FixDef = {
     'It used to do 30 km on a charge. Now it dies after about 12 km and I can’t get home. The battery must be worn out, right?',
     'Antes hacía 30 km con una carga. Ahora se apaga a los 12 km y no llego a casa. Seguro que la batería está gastada, ¿no?',
   ),
-  rule: 3,
-  ruleHow: l(
-    '“Old battery” is a guess. Ride it, then look at where the energy actually goes: a thermal camera shows heat, and heat is energy that went somewhere.',
-    '“Batería vieja” es una suposición. Úsalo y luego mira a dónde va realmente la energía: una cámara térmica muestra el calor, y el calor es energía que fue a algún lado.',
+  lesson: l(
+    '“Old battery” was a guess. Looking is better than guessing: energy never disappears, so if the scooter runs out early, the energy went somewhere. The thermal camera shows where, because wasted energy turns into heat.',
+    '“Batería vieja” era una suposición. Mirar es mejor que suponer: la energía nunca desaparece, así que si el patinete se queda sin batería antes, la energía fue a algún lado. La cámara térmica muestra dónde, porque la energía desperdiciada se convierte en calor.',
   ),
   system: l(
     'The battery stores energy (Wh). The motor turns it into motion, which is spent pushing air and flexing the tyres, and, if anything rubs, heating parts. A healthy scooter uses about 10 Wh per km at 25 km/h, so a 290 Wh battery should go about 29 km.',

@@ -44,10 +44,10 @@ const content: LawContent = {
     {
       kind: 'text',
       kicker: l('Washington State, 7 November 1940', 'Estado de Washington, 7 de noviembre de 1940'),
-      title: l('The bridge that danced', 'El puente que bailaba'),
+      title: l('The bridge that bounced', 'El puente que rebotaba'),
       body: l(
-        'The Tacoma Narrows Bridge had opened four months earlier: the third-longest suspension bridge in the world, with a main span of 853 m and a deck only 12 m wide. It was so light and slender that it bounced up and down even in a breeze. People drove across just for the ride, and called it Galloping Gertie.',
-        'El puente de Tacoma Narrows se había inaugurado cuatro meses antes: el tercer puente colgante más largo del mundo, con un vano central de 853 m y un tablero de solo 12 m de ancho. Era tan liviano y esbelto que rebotaba incluso con brisa. La gente lo cruzaba solo por el paseo, y lo apodaron Galloping Gertie («Gertie la galopante»).',
+        'The Tacoma Narrows Bridge had opened only four months earlier. It was the third-longest suspension bridge in the world, with a middle span of 853 m, but its deck was just 12 m wide and very thin. Even in a breeze it bounced up and down, so people nicknamed it Galloping Gertie and drove across just for the ride.',
+        'El puente de Tacoma Narrows se había inaugurado solo cuatro meses antes. Era el tercer puente colgante más largo del mundo, con un tramo central de 853 m, pero su tablero tenía solo 12 m de ancho y era muy delgado. Hasta con brisa rebotaba arriba y abajo, así que lo apodaron Galloping Gertie («Gertie la galopante») y la gente lo cruzaba solo por el paseo.',
       ),
     },
     diagram(
@@ -55,8 +55,8 @@ const content: LawContent = {
         kicker: l('That morning', 'Esa mañana'),
         title: l('Then it began to twist', 'Entonces empezó a torcerse'),
         caption: l(
-          'In a steady wind the deck switched from bouncing to twisting: one edge rose while the other fell, again and again. Each twist tilted the deck so the wind caught it a little harder on the way back. The bridge was feeding its own motion.',
-          'Con un viento constante el tablero pasó de rebotar a torcerse: un borde subía mientras el otro bajaba, una y otra vez. Cada torsión inclinaba el tablero de modo que el viento lo agarraba un poco más fuerte a la vuelta. El puente alimentaba su propio movimiento.',
+          'In a steady wind, the deck switched from bouncing to twisting: one edge rose while the other fell, again and again. Each twist tilted the deck so that the wind pushed it harder on the way back, which made the next twist bigger. The bridge was feeding its own motion. Engineers call this flutter.',
+          'Con un viento constante, el tablero pasó de rebotar a torcerse: un borde subía mientras el otro bajaba, una y otra vez. Cada torsión inclinaba el tablero de forma que el viento lo empujaba más fuerte a la vuelta, y eso agrandaba la torsión siguiente. El puente alimentaba su propio movimiento. Los ingenieros lo llaman flameo (en inglés, flutter).',
         ),
       },
       twistSvg,
@@ -67,8 +67,8 @@ const content: LawContent = {
       stat: '64',
       statUnit: l('km/h of wind', 'km/h de viento'),
       body: l(
-        'A strong wind, but nothing a bridge shouldn’t shrug off. It wasn’t the size of the push that tore the deck apart. It was the timing: every swing set up the next one, so the twisting grew for about an hour.',
-        'Un viento fuerte, pero nada que un puente no debiera aguantar. No fue el tamaño del empuje lo que rompió el tablero. Fue el momento: cada vaivén preparaba el siguiente, así que la torsión creció durante cerca de una hora.',
+        'That’s a strong wind, but nothing a bridge shouldn’t handle. What destroyed the deck wasn’t the size of the push but its timing: every swing set up a slightly bigger one. The twisting kept growing for about an hour.',
+        'Es un viento fuerte, pero nada que un puente no debiera aguantar. Lo que destruyó el tablero no fue el tamaño del empuje sino su momento: cada vaivén preparaba uno un poco más grande. La torsión siguió creciendo durante cerca de una hora.',
       ),
     },
     {
@@ -76,8 +76,8 @@ const content: LawContent = {
       kicker: l('Just after 11 am', 'Poco después de las 11'),
       title: l('Into the water', 'Al agua'),
       body: l(
-        'A newspaper editor, Leonard Coatsworth, abandoned his car on the heaving deck and crawled to safety on his hands and knees. His daughter’s dog, Tubby, was still inside. Minutes later the middle of the bridge tore away and fell into the water. Tubby was the only life lost.',
-        'Un editor de periódico, Leonard Coatsworth, abandonó su auto en el tablero que se sacudía y se arrastró a salvo en cuatro patas. Adentro quedó Tubby, el perro de su hija. Minutos después el centro del puente se desprendió y cayó al agua. Tubby fue la única vida perdida.',
+        'A newspaper editor, Leonard Coatsworth, had to leave his car on the heaving deck and crawl to safety on his hands and knees. His daughter’s dog, Tubby, was still in the car. Soon after, the middle of the bridge tore loose and fell into the water. Tubby was the only life lost.',
+        'Un editor de periódico, Leonard Coatsworth, tuvo que dejar su auto en el tablero que se sacudía y ponerse a salvo a gatas. Tubby, el perro de su hija, seguía en el auto. Poco después, el centro del puente se desprendió y cayó al agua. Tubby fue la única vida perdida.',
       ),
     },
     diagram(
@@ -85,8 +85,8 @@ const content: LawContent = {
         kicker: l('The rhythm it likes', 'El ritmo que le gusta'),
         title: l('Push in rhythm and it grows', 'Empuja a su ritmo y crece'),
         caption: l(
-          'Everything that can wobble has a rhythm it likes: its natural frequency. Push in time with it and each push adds to the last, like pushing a child on a swing. Spinning parts push too: an off-centre weight tugs once per turn. The cures are to balance it, damp it, or change its rhythm. The new Tacoma bridge got a deep, stiff, open deck.',
-          'Todo lo que puede oscilar tiene un ritmo que le gusta: su frecuencia natural. Empuja a ese ritmo y cada empujón se suma al anterior, como al empujar a un niño en un columpio. Lo que gira también empuja: un peso descentrado tira una vez por vuelta. La cura es equilibrarlo, amortiguarlo o cambiar su ritmo. El nuevo puente de Tacoma recibió un tablero profundo, rígido y abierto.',
+          'Anything that can sway or bounce has a rhythm it moves in most easily: its natural frequency. Push in time with that rhythm and each push adds to the last, like pushing a child on a swing. A spinning wheel with an off-centre weight gives exactly that kind of push, once per turn. The cures are to balance it, to damp the motion, or to change the rhythm. The new Tacoma bridge was built with a deep, stiff deck that lets the wind through.',
+          'Todo lo que puede oscilar o rebotar tiene un ritmo en el que se mueve con más facilidad: su frecuencia natural. Empuja a ese ritmo y cada empujón se suma al anterior, como al empujar a un niño en un columpio. Una rueda que gira con un peso descentrado da justo ese tipo de empujón, una vez por vuelta. La cura es equilibrarla, amortiguar el movimiento o cambiar el ritmo. El nuevo puente de Tacoma se construyó con un tablero profundo y rígido que deja pasar el viento.',
         ),
       },
       swingSvg,
@@ -94,8 +94,8 @@ const content: LawContent = {
     {
       kind: 'law',
       body: l(
-        'Mass resists being sped up or slowed down, and spinning mass resists more the further it sits from the axle: that’s how a flywheel smooths an engine. An off-centre weight makes a spinning part shake, harder the faster it turns. And everything has a natural rhythm: push in time with it and the shaking grows. Balance what spins, and keep pushes out of step.',
-        'La masa se resiste a que la aceleres o la frenes, y la masa que gira se resiste más cuanto más lejos está del eje: así un volante suaviza un motor. Un peso descentrado hace temblar lo que gira, más fuerte cuanto más rápido gira. Y todo tiene un ritmo natural: empuja a ese ritmo y el temblor crece. Equilibra lo que gira y no empujes a su ritmo.',
+        'Mass resists being sped up or slowed down, and spinning mass resists more the farther it sits from the axle; that’s how a flywheel keeps an engine turning smoothly. A spinning part with its weight off-centre shakes, harder the faster it spins. And everything has a natural rhythm: push in time with it and the shaking grows. So balance what spins, and keep pushes out of step with natural rhythms.',
+        'La masa se resiste a que la aceleres o la frenes, y la masa que gira se resiste más cuanto más lejos está del eje; así un volante mantiene un motor girando suave. Una pieza que gira con el peso descentrado tiembla, más fuerte cuanto más rápido gira. Y todo tiene un ritmo natural: empuja a ese ritmo y el temblor crece. Así que equilibra lo que gira y no empujes al ritmo natural de las cosas.',
       ),
     },
   ],
@@ -152,6 +152,17 @@ const content: LawContent = {
       ),
     },
   ],
+  sources: [
+    { kind: 'story', title: 'Tacoma Narrows Bridge history: Collapse', site: 'Washington State Department of Transportation', url: 'https://www.wsdot.wa.gov/TNBHistory/Collapse.htm' },
+    { kind: 'story', title: 'Tacoma Narrows Bridge (1940)', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)' },
+    { kind: 'story', title: 'Science history: The Tacoma Narrows Bridge collapses, forcing a complete rethink in structural engineering', site: 'Live Science', url: 'https://www.livescience.com/technology/engineering/science-history-the-tacoma-narrows-bridge-collapses-forcing-a-complete-rethink-in-structural-engineering-nov-7-1940' },
+    { kind: 'science', title: '10.3 Dynamics of Rotational Motion: Rotational Inertia', site: 'OpenStax College Physics', url: 'https://openstax.org/books/college-physics/pages/10-3-dynamics-of-rotational-motion-rotational-inertia' },
+    { kind: 'science', title: '16.8 Forced Oscillations and Resonance', site: 'OpenStax College Physics', url: 'https://openstax.org/books/college-physics/pages/16-8-forced-oscillations-and-resonance' },
+    { kind: 'science', title: 'Flywheel', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Flywheel' },
+    { kind: 'science', title: 'Vibration isolation', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Vibration_isolation' },
+    { kind: 'science', title: 'Washing machine vibrates and moves (transport bolts)', site: 'Bosch UK', url: 'https://www.bosch-home.co.uk/customer-service/get-support/washing-machine-vibrates-and-moves' },
+    { kind: 'science', title: 'Samsung washing machine is shaking too much', site: 'Samsung US', url: 'https://www.samsung.com/us/support/troubleshoot/TSG10007111/' },
+  ],
   formula: {
     visual: (host) =>
       sliderVisual(host, {
@@ -197,8 +208,8 @@ const content: LawContent = {
       { sym: 'r', text: l('how far that mass is from the axle, in m', 'qué tan lejos del eje está esa masa, en m'), color: 'var(--accent2)' },
     ],
     reading: l(
-      'Where the mass sits matters more than how much there is. Twice as far from the axle is four times the inertia. That’s why a flywheel keeps its mass in a heavy rim, and why a spinning skater speeds up by pulling their arms in.',
-      'Dónde está la masa importa más que cuánta hay. El doble de lejos del eje es cuatro veces la inercia. Por eso un volante lleva la masa en un aro pesado, y quien patina girando acelera al recoger los brazos.',
+      'Where the mass sits matters more than how much there is: put it twice as far from the axle and it becomes four times harder to speed up or slow down. That’s why a flywheel keeps its mass in a heavy rim, and why a spinning skater speeds up by pulling their arms in.',
+      'Dónde está la masa importa más que cuánta hay: ponla el doble de lejos del eje y costará cuatro veces más acelerarla o frenarla. Por eso un volante lleva la masa en un aro pesado, y quien patina girando acelera al recoger los brazos.',
     ),
   },
 };

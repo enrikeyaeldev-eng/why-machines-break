@@ -1200,15 +1200,20 @@ input[type='range']::-moz-range-thumb {
   color: #d5dce5;
 }
 .beat .stat {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 8px;
+  row-gap: 6px;
   font: 700 clamp(72px, 26vw, 140px) / 0.85 var(--display);
   color: var(--accent);
   letter-spacing: -0.01em;
 }
 .beat .stat small {
-  font-size: 0.32em;
+  font-size: clamp(24px, 7vw, 40px);
+  line-height: 1.05;
   color: var(--text);
   letter-spacing: 0.04em;
-  margin-left: 6px;
 }
 .beat .diagram {
   background: var(--panel);
@@ -1395,31 +1400,43 @@ input[type='range']::-moz-range-thumb {
 }
 
 /* ---------- fix it ---------- */
-.rule-chip {
+.method {
   display: flex;
-  gap: 10px;
-  align-items: flex-start;
-  padding: 12px;
-  border-radius: 14px;
-  background: rgba(169, 139, 255, 0.08);
-  border: 1px solid rgba(169, 139, 255, 0.35);
+  gap: 6px;
+  width: 100%;
   margin: 8px 0 10px;
-  font-size: 14px;
-  color: #d9d1ff;
+  padding: 0;
+  border: 0;
+  background: none;
   cursor: pointer;
   text-align: left;
-  width: 100%;
+  font: inherit;
 }
-.rule-n {
-  flex: none;
+.method-step {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 8px 9px;
+  border-radius: 12px;
+  background: rgba(169, 139, 255, 0.08);
+  border: 1px solid rgba(169, 139, 255, 0.3);
+  color: #d9d1ff;
+  font-size: 12.5px;
+  line-height: 1.2;
+}
+.method-step b {
   font: 700 12px/1 var(--display);
-  letter-spacing: 0.1em;
   color: var(--violet);
-  text-transform: uppercase;
-  padding-top: 2px;
 }
-.rule-chip b {
-  color: #fff;
+.method-list {
+  padding-left: 22px;
+  margin: 8px 0 12px;
+}
+.method-list li {
+  margin: 0 0 10px;
+  font-size: 15.5px;
+  line-height: 1.45;
 }
 .symptom {
   position: relative;
@@ -1926,4 +1943,58 @@ details.sys[open] > summary::after {
   border: 1px solid var(--line);
   border-radius: 10px;
   padding: 4px 2px 0;
+}
+
+/* ---------- sources ---------- */
+.src-list {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 4px;
+  display: grid;
+  gap: 8px;
+}
+.src-list li {
+  font-size: 14.5px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.src-list a {
+  color: var(--accent2);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+}
+.src-site {
+  color: var(--muted);
+}
+.src-h {
+  font: 700 12px/1 var(--display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--dim);
+  margin: 14px 0 4px;
+}
+.src-note {
+  font-size: 13.5px;
+  margin: 14px 0 0;
+}
+details.sources {
+  cursor: auto;
+  user-select: text;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+details.sources > summary {
+  cursor: pointer;
+  list-style: none;
+  font: 700 12.5px/1.2 var(--display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+details.sources > summary::after {
+  content: ' ▾';
+}
+details.sources[open] > summary::after {
+  content: ' ▴';
 }

@@ -48,30 +48,30 @@ const content: LawContent = {
     {
       kind: 'text',
       kicker: l('Kansas City, 17 July 1981', 'Kansas City, 17 de julio de 1981'),
-      title: l('A dance in the atrium', 'Un baile en el atrio'),
+      title: l('A dance under the walkways', 'Un baile bajo las pasarelas'),
       body: l(
-        'About 1,600 people crowd the new hotel’s atrium for a Friday tea dance. Dozens more watch from walkways that hang from the ceiling on steel rods, four floors up and two floors up.',
-        'Unas 1600 personas llenan el atrio del hotel nuevo para un baile de viernes. Decenas más miran desde pasarelas que cuelgan del techo con varillas de acero, en el cuarto y en el segundo piso.',
+        'About 1,600 people filled the atrium of the new Hyatt Regency hotel for a Friday evening tea dance. Above them, three walkways crossed the atrium at the second, third and fourth floors, hanging from the roof on steel rods. Dozens of people stood on them to watch the dancers.',
+        'Unas 1600 personas llenaban el atrio del nuevo hotel Hyatt Regency para un baile de viernes por la tarde. Sobre ellas, tres pasarelas cruzaban el atrio en el segundo, el tercer y el cuarto piso, colgadas del techo con varillas de acero. Decenas de personas estaban en ellas mirando el baile.',
       ),
     },
     diagram(
       {
-        kicker: l('A small change on a drawing', 'Un pequeño cambio en un plano'),
+        kicker: l('A change during construction', 'Un cambio durante la obra'),
         title: l('Twice the load on one nut', 'El doble de carga en una tuerca'),
         caption: l(
-          'The design hung both walkways from one long rod. Long rods were awkward to fit, so the builder used two short ones: the upper walkway now hung from the ceiling and the lower one hung from the upper one. The nut under the upper walkway now carried both.',
-          'El diseño colgaba ambas pasarelas de una varilla larga. Era incómoda de montar, así que el constructor usó dos cortas: la pasarela de arriba colgaba del techo y la de abajo, de la de arriba. La tuerca bajo la pasarela de arriba ahora cargaba las dos.',
+          'The fourth-floor walkway hung directly above the second-floor one. The design hung both from the same long rods, so each nut held up only its own walkway. Long rods were hard to fit, so two shorter rods were used instead: the top walkway hung from the roof, and the lower walkway hung from the top one. Now the nuts under the top walkway carried both walkways.',
+          'La pasarela del cuarto piso colgaba justo encima de la del segundo. El diseño colgaba las dos de las mismas varillas largas, así que cada tuerca sostenía solo su propia pasarela. Las varillas largas eran difíciles de montar, así que se usaron dos varillas más cortas: la pasarela de arriba colgaba del techo y la de abajo colgaba de la de arriba. Ahora las tuercas bajo la pasarela de arriba cargaban con las dos.',
         ),
       },
       rodsSvg,
     ),
     {
       kind: 'text',
-      kicker: l('Nothing is rigid', 'Nada es rígido'),
-      title: l('The edge bends', 'El borde se dobla'),
+      kicker: l('Where it gave way', 'Donde cedió'),
+      title: l('The steel bent around the nut', 'El acero se dobló alrededor de la tuerca'),
       body: l(
-        'The upper walkway rested on its nut through a beam made of two thin steel channels. Under double the load, their thin edges slowly bent, like the lid of a cardboard box, and the nut began to pull through.',
-        'La pasarela de arriba se apoyaba en su tuerca a través de una viga hecha con dos perfiles finos de acero. Con el doble de carga, sus bordes delgados se fueron doblando, como la tapa de una caja de cartón, y la tuerca empezó a atravesarla.',
+        'Each of those nuts pressed up on a beam made of two thin steel channels welded together along their edges. Steel always bends a little under load, and under double the load the thin steel around the nut bent out of shape. The weld split open, and the nut and rod pulled right through the beam.',
+        'Cada una de esas tuercas apretaba hacia arriba una viga hecha con dos perfiles delgados de acero soldados por los bordes. El acero siempre se dobla un poco con la carga, y con el doble de carga el acero delgado alrededor de la tuerca se deformó. La soldadura se abrió, y la tuerca y la varilla atravesaron la viga.',
       ),
     },
     {
@@ -80,8 +80,8 @@ const content: LawContent = {
       stat: '114',
       statUnit: l('people killed', 'personas muertas'),
       body: l(
-        'The connection let go. Both walkways fell into the crowd; more than 200 more were injured. Investigators found the original design was already too weak, and the change had doubled the load.',
-        'La unión cedió. Ambas pasarelas cayeron sobre la gente; más de 200 resultaron heridas. Los investigadores vieron que el diseño original ya era débil, y el cambio había duplicado la carga.',
+        'The fourth-floor walkway fell onto the second-floor one, and both fell onto the crowd below. More than 180 people were injured. Investigators found that even the original design was too weak for the building code, and the change had doubled the load on its weakest connection.',
+        'La pasarela del cuarto piso cayó sobre la del segundo, y las dos cayeron sobre la gente. Más de 180 personas resultaron heridas. Los investigadores vieron que incluso el diseño original era demasiado débil para el reglamento, y el cambio había duplicado la carga en su unión más débil.',
       ),
     },
     diagram(
@@ -89,8 +89,8 @@ const content: LawContent = {
         kicker: l('The idea', 'La idea'),
         title: l('Force over area', 'Fuerza sobre área'),
         caption: l(
-          'What breaks things is stress: force divided by the area that carries it. The rod’s whole load pressed through one small nut onto a thin edge. Big force, small area, huge stress.',
-          'Lo que rompe las cosas es el esfuerzo: la fuerza dividida por el área que la soporta. Toda la carga de la varilla apretaba a través de una tuerca pequeña sobre un borde delgado. Fuerza grande, área chica, esfuerzo enorme.',
+          'Whether a part breaks depends on its stress: the force on it divided by the area that carries that force. At each connection, the weight of two walkways squeezed through one small nut onto a thin strip of steel. A big force on a small area makes a huge stress.',
+          'Que una pieza se rompa depende de su esfuerzo: la fuerza que recibe dividida por el área que la soporta. En cada unión, el peso de dos pasarelas pasaba por una tuerca pequeña hacia una franja delgada de acero. Mucha fuerza sobre poca área da un esfuerzo enorme.',
         ),
       },
       areaSvg,
@@ -98,8 +98,8 @@ const content: LawContent = {
     {
       kind: 'law',
       body: l(
-        'Everything bends. Every part is a spring: load it and it gives a little. Stress (force ÷ area) tells you how close it is to failing; shape tells you how much it bends. Spread loads over more area, and put material where it works hardest.',
-        'Todo se dobla. Cada pieza es un resorte: cárgala y cede un poco. El esfuerzo (fuerza ÷ área) dice cuán cerca está de fallar; la forma dice cuánto se dobla. Reparte las cargas en más área y pon el material donde más trabaja.',
+        'Nothing is perfectly rigid: every part bends a little under load, like a very stiff spring. How much it bends depends on its shape, which is why a plank standing on its edge is far stiffer than the same plank lying flat. Whether it breaks depends on its stress, force divided by area. So spread loads over more area, and put material where the load is.',
+        'Nada es perfectamente rígido: toda pieza se dobla un poco con la carga, como un resorte muy duro. Cuánto se dobla depende de su forma; por eso una tabla de canto es mucho más rígida que la misma tabla acostada. Que se rompa depende de su esfuerzo, fuerza dividida por área. Así que reparte las cargas en más área y pon material donde está la carga.',
       ),
     },
   ],
@@ -147,6 +147,15 @@ const content: LawContent = {
       ),
     },
   ],
+  sources: [
+    { kind: 'story', title: 'Walkway Collapse, Kansas City, Missouri, 1981', site: 'NIST', url: 'https://www.nist.gov/el/walkway-collapse-kansas-city-missouri-1981' },
+    { kind: 'story', title: 'Investigation of the Kansas City Hyatt Regency Walkways Collapse (Building Science Series 143)', site: 'National Bureau of Standards', url: 'https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience143.pdf' },
+    { kind: 'story', title: 'Hyatt Regency walkway collapse', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse' },
+    { kind: 'story', title: 'Understanding the tragic Hyatt Regency walkway collapse', site: 'Engineers Ireland', url: 'https://www.engineersireland.ie/Engineers-Journal/Civil/understanding-the-tragic-hyatt-regency-walkway-collapse' },
+    { kind: 'story', title: 'Hyatt Regency Skywalk Collapse Remembered', site: 'STRUCTURE magazine', url: 'https://www.structuremag.org/article/hyatt-regency-skywalk-collapse-remembered/' },
+    { kind: 'science', title: '5.3 Elasticity: Stress and Strain', site: 'OpenStax College Physics', url: 'https://openstax.org/books/college-physics/pages/5-3-elasticity-stress-and-strain' },
+    { kind: 'science', title: 'Second moment of area (why shape decides stiffness)', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Second_moment_of_area' },
+  ],
   formula: {
     visual: (host) =>
       sliderVisual(host, {
@@ -192,8 +201,8 @@ const content: LawContent = {
       { sym: 'A', text: l('area that carries it, in mm².', 'área que la soporta, en mm².'), color: 'var(--green)' },
     ],
     reading: l(
-      'Same force, smaller area, more stress. Parts fail when stress, not force, gets too high, and every part bends a little under stress.',
-      'Misma fuerza, menos área, más esfuerzo. Las piezas fallan cuando el esfuerzo, no la fuerza, es demasiado alto, y toda pieza se dobla un poco bajo esfuerzo.',
+      'Stress tells you how hard each little bit of the material is working. With the same force, half the area means twice the stress. Parts break when the stress, not the force, gets too high, which is why a thin edge under a small nut can fail under a load that a thick plate would carry easily.',
+      'El esfuerzo dice cuánto trabaja cada pedacito del material. Con la misma fuerza, la mitad de área significa el doble de esfuerzo. Las piezas se rompen cuando el esfuerzo, no la fuerza, es demasiado alto; por eso un borde delgado bajo una tuerca pequeña puede fallar con una carga que una placa gruesa aguantaría fácilmente.',
     ),
   },
 };

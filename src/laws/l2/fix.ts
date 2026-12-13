@@ -39,10 +39,9 @@ const def: FixDef = {
     'It flies on the flat, but I can’t get up the hill to my house. Halfway up the pedals just stop and I have to walk.',
     'En el llano vuela, pero no puedo subir la cuesta hasta mi casa. A mitad de camino los pedales se frenan y tengo que bajarme.',
   ),
-  rule: 2,
-  ruleHow: l(
-    'The shop test-rode it on the flat and found nothing. Reproduce the failure where it happens, on the hill, before you change anything.',
-    'En el taller la probaron en el llano y no encontraron nada. Reproduce la falla donde ocurre, en la cuesta, antes de cambiar nada.',
+  lesson: l(
+    'The shop rode the bike on the flat and found nothing wrong, because on the flat nothing is wrong. Test a machine where and how it fails, here on the hill, before you change anything.',
+    'En el taller probaron la bici en el llano y no encontraron nada, porque en el llano no falla nada. Prueba la máquina donde y como falla, aquí en la cuesta, antes de cambiar nada.',
   ),
   system: l(
     'Leo’s legs turn the cranks; the chainring pulls the chain; the chain turns the rear cog and wheel. One pedal turn moves the bike (front teeth ÷ rear teeth) × 2.1 m. Standing up, Leo can push about 80 N·m on the cranks for a short climb.',

@@ -8,7 +8,7 @@ const sameEnergySvg = (en: boolean) => `<svg viewBox="0 0 320 190" role="img" ar
   <rect x="18" y="40" width="70" height="8" rx="4" fill="url(#fl3)"/>
   <rect x="88" y="30" width="34" height="26" rx="4" fill="#e8a25a"/>
   <text x="70" y="82" text-anchor="middle" fill="#edf1f6" font-size="13" font-weight="700">0.76 kg</text>
-  <text x="70" y="99" text-anchor="middle" fill="#9ba7b6" font-size="12">${en ? 'at 870 km/h' : 'a 870 km/h'}</text>
+  <text x="70" y="99" text-anchor="middle" fill="#9ba7b6" font-size="12">${en ? 'at 880 km/h' : 'a 880 km/h'}</text>
   <g transform="translate(196 26)">
     <rect x="0" y="12" width="96" height="22" rx="8" fill="#3fa7ff"/>
     <path d="M18 12 L30 0 H64 L78 12 Z" fill="#3fa7ff"/>
@@ -47,31 +47,31 @@ const content: LawContent = {
     {
       kind: 'text',
       kicker: l('Florida, 16 January 2003', 'Florida, 16 de enero de 2003'),
-      title: l('Something hits the wing', 'Algo golpea el ala'),
+      title: l('Foam hits the wing', 'La espuma golpea el ala'),
       body: l(
-        '82 seconds after launch, a piece of foam insulation the size of a small suitcase breaks off Columbia’s fuel tank and smacks into the edge of the left wing. Foam had fallen off on earlier flights. Nothing bad had happened.',
-        'A los 82 segundos del despegue, un trozo de espuma aislante del tamaño de una maleta pequeña se desprende del tanque de combustible del Columbia y golpea el borde del ala izquierda. Ya se había desprendido espuma en otros vuelos y nunca pasó nada.',
+        'About 82 seconds after the Space Shuttle Columbia lifted off, a piece of foam insulation roughly the size of a small suitcase broke off its big fuel tank and struck the front edge of the left wing. Foam had come off on earlier flights too, and nothing terrible had happened, so it didn’t seem urgent.',
+        'Unos 82 segundos después del despegue del transbordador Columbia, un trozo de espuma aislante, más o menos del tamaño de una maleta pequeña, se desprendió de su gran tanque de combustible y golpeó el borde delantero del ala izquierda. En otros vuelos también se había desprendido espuma sin que pasara nada grave, así que no parecía urgente.',
       ),
     },
     {
       kind: 'stat',
-      kicker: l('How light?', '¿Qué tan liviana?'),
+      kicker: l('How heavy was it?', '¿Cuánto pesaba?'),
       get stat() {
         return num(0.76, 2);
       },
       statUnit: l('kg of foam', 'kg de espuma'),
       body: l(
-        'Lighter than a bag of sugar. Managers decided it was a maintenance issue, not a safety one. How could something that light hurt a spacecraft?',
-        'Menos que un paquete de azúcar. Los jefes decidieron que era un tema de mantenimiento, no de seguridad. ¿Cómo algo tan liviano iba a dañar una nave?',
+        'Less than a bag of sugar. Managers decided the strike was a maintenance job for after the flight, not a danger to the crew. After all, how could something so light hurt a spacecraft?',
+        'Menos que un paquete de azúcar. Los jefes decidieron que el golpe era un tema de mantenimiento para después del vuelo, no un peligro para la tripulación. Al fin y al cabo, ¿cómo algo tan liviano iba a dañar una nave?',
       ),
     },
     diagram(
       {
-        kicker: l('But it was fast', 'Pero iba rápida'),
+        kicker: l('The answer: speed', 'La respuesta: la velocidad'),
         title: l('Speed counts twice', 'La velocidad cuenta doble'),
         caption: l(
-          'The shuttle was accelerating hard; the foam slowed down in the air. It hit the wing at about 870 km/h, carrying as much energy as a small car at 24 km/h. That energy had to go somewhere: into cracking the wing’s heat-shield panel.',
-          'El transbordador aceleraba con fuerza y la espuma se frenó en el aire. Golpeó el ala a unos 870 km/h, con tanta energía como un auto pequeño a 24 km/h. Esa energía tenía que ir a algún lado: a romper el panel de escudo térmico del ala.',
+          'As soon as it broke off, the foam slowed down in the air while the shuttle kept speeding up, so it hit the wing at about 880 km/h. A moving object’s energy grows with its speed times its speed, so at that speed the light foam carried as much energy as a one-tonne car at 24 km/h. All that energy went into the wing’s heat shield and, as investigators later found, broke a hole in it.',
+          'Nada más desprenderse, la espuma se frenó en el aire mientras el transbordador seguía acelerando, así que golpeó el ala a unos 880 km/h. La energía de un objeto en movimiento crece con su velocidad multiplicada por su velocidad, así que a esa velocidad la espuma liviana llevaba tanta energía como un auto de una tonelada a 24 km/h. Toda esa energía fue a parar al escudo térmico del ala y, como se supo después, le abrió un agujero.',
         ),
       },
       sameEnergySvg,
@@ -81,17 +81,17 @@ const content: LawContent = {
       kicker: l('1 February 2003', '1 de febrero de 2003'),
       title: l('Coming home', 'El regreso'),
       body: l(
-        'To land, a shuttle must get rid of the energy of moving at 27,000 km/h. The heat shield turns it into heat in the air, up to about 1,600 °C on the wing edges. Through the hidden crack, hot gas poured into the wing and melted it from inside. Columbia broke apart over Texas. All seven astronauts died.',
-        'Para aterrizar, el transbordador debe deshacerse de la energía de ir a 27 000 km/h. El escudo térmico la convierte en calor en el aire: hasta unos 1600 °C en los bordes de las alas. Por la grieta oculta, el gas caliente entró al ala y la derritió por dentro. El Columbia se desintegró sobre Texas. Murieron los siete astronautas.',
+        'To land, a spacecraft has to get rid of the huge energy of its orbital speed. The shuttle does it by ploughing through the air, which turns that energy into heat: up to about 1,600 °C on the wing edges. The heat shield normally keeps that heat out, but through the hole, hot gas poured into the wing and melted it from inside. Columbia broke apart over Texas, and all seven astronauts died.',
+        'Para aterrizar, una nave tiene que deshacerse de la enorme energía de su velocidad orbital. El transbordador lo hace abriéndose paso a través del aire, que convierte esa energía en calor: hasta unos 1600 °C en los bordes de las alas. El escudo térmico normalmente deja ese calor afuera, pero por el agujero el gas caliente entró al ala y la derritió por dentro. El Columbia se desintegró sobre Texas y murieron los siete astronautas.',
       ),
     },
     {
       kind: 'text',
-      kicker: l('San Antonio, July 2003', 'San Antonio, julio de 2003'),
-      title: l('The test that ended the argument', 'La prueba que cerró la discusión'),
+      kicker: l('San Antonio, 7 July 2003', 'San Antonio, 7 de julio de 2003'),
+      title: l('The test that settled it', 'La prueba que lo zanjó'),
       body: l(
-        'Investigators fired a block of the same foam from a gas cannon at a spare wing panel, at the same speed. It punched a hole about 41 cm wide. “It’s just foam” was never said again.',
-        'Los investigadores dispararon con un cañón de gas un bloque de la misma espuma contra un panel de ala de repuesto, a la misma velocidad. Abrió un agujero de unos 41 cm. Nadie volvió a decir “es solo espuma”.',
+        'Some people still doubted that foam could do that. So investigators used a gas cannon to fire a block of the same foam, with the same weight, at a real wing panel at about the same speed. It punched a hole about 41 cm across. Nobody said “it’s just foam” again.',
+        'Algunos aún dudaban de que la espuma pudiera hacer eso. Así que los investigadores dispararon con un cañón de gas un bloque de la misma espuma, con el mismo peso, contra un panel de ala real, a casi la misma velocidad. Abrió un agujero de unos 41 cm. Nadie volvió a decir “es solo espuma”.',
       ),
     },
     diagram(
@@ -99,8 +99,8 @@ const content: LawContent = {
         kicker: l('The idea', 'La idea'),
         title: l('Energy changes form', 'La energía cambia de forma'),
         caption: l(
-          'Energy is never created or destroyed. Motion becomes heat in brakes, sound in a crash, bent metal in a dent. If something stops, ask where its energy went. If something is hot, ask where the energy came from.',
-          'La energía no se crea ni se destruye. El movimiento se vuelve calor en los frenos, sonido en un choque, metal doblado en una abolladura. Si algo se frena, pregunta a dónde fue su energía. Si algo está caliente, pregunta de dónde vino.',
+          'Energy is never created or destroyed; it only changes form. When the foam hit, its energy of motion went into smashing the heat shield. On the way home, the shuttle’s energy of motion became heat. In a bike’s brakes, motion becomes warm brake pads. So when something slows down, ask where its energy went, and when something gets hot, ask where that energy came from.',
+          'La energía no se crea ni se destruye: solo cambia de forma. Cuando la espuma golpeó, su energía de movimiento se gastó en romper el escudo térmico. En el regreso, la energía de movimiento del transbordador se volvió calor. En los frenos de una bici, el movimiento se vuelve pastillas calientes. Así que, cuando algo se frena, pregunta a dónde fue su energía, y cuando algo se calienta, pregunta de dónde vino.',
         ),
       },
       brakeSvg,
@@ -108,8 +108,8 @@ const content: LawContent = {
     {
       kind: 'law',
       body: l(
-        'Energy never vanishes: it only changes form. Every machine leaks some of it as heat, and heat in the wrong place is a clue. Find where the energy went and you’ll find the fault.',
-        'La energía nunca desaparece: solo cambia de forma. Toda máquina pierde parte como calor, y el calor en el lugar equivocado es una pista. Encuentra a dónde fue la energía y encontrarás la falla.',
+        'Energy never disappears; it only changes form. Every machine turns some of its energy into heat it doesn’t want, so heat in the wrong place is a clue. When a machine is slow, weak or runs out early, follow the energy: find where it went, and you’ll find the fault.',
+        'La energía nunca desaparece; solo cambia de forma. Toda máquina convierte parte de su energía en calor que no quiere, así que el calor en el lugar equivocado es una pista. Cuando una máquina va lenta, le falta fuerza o se queda sin batería antes de tiempo, sigue la energía: averigua a dónde fue y encontrarás la falla.',
       ),
     },
   ],
@@ -157,6 +157,14 @@ const content: LawContent = {
       ),
     },
   ],
+  sources: [
+    { kind: 'story', title: 'Columbia Accident Investigation Board Report, Volume I (2003)', site: 'NASA', url: 'https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf' },
+    { kind: 'story', title: 'Space Shuttle Columbia disaster', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Space_Shuttle_Columbia_disaster' },
+    { kind: 'science', title: '7.2 Kinetic Energy and the Work-Energy Theorem', site: 'OpenStax College Physics', url: 'https://openstax.org/books/college-physics/pages/7-2-kinetic-energy-and-the-work-energy-theorem' },
+    { kind: 'science', title: '7.6 Conservation of Energy', site: 'OpenStax College Physics', url: 'https://openstax.org/books/college-physics/pages/7-6-conservation-of-energy' },
+    { kind: 'science', title: '7.7 Power', site: 'OpenStax College Physics', url: 'https://openstax.org/books/college-physics/pages/7-7-power' },
+    { kind: 'science', title: 'Disc brake', site: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Disc_brake' },
+  ],
   formula: {
     visual: (host) =>
       sliderVisual(host, {
@@ -199,8 +207,8 @@ const content: LawContent = {
       { sym: 'v', text: l('speed, in metres per second (km/h ÷ 3.6).', 'velocidad, en metros por segundo (km/h ÷ 3,6).'), color: 'var(--blue)' },
     ],
     reading: l(
-      'Speed counts twice. Double the speed and you carry four times the energy, and when you stop, all of it turns into heat somewhere.',
-      'La velocidad cuenta dos veces. Al doble de velocidad llevas cuatro veces la energía, y al detenerte toda ella se convierte en calor en algún lado.',
+      'Speed is multiplied by itself, so it counts twice: double the speed and you carry four times the energy. And when anything stops, all of that energy has to go somewhere, usually into heat in the brakes, or into damage in a crash.',
+      'La velocidad se multiplica por sí misma, así que cuenta dos veces: al doble de velocidad llevas cuatro veces la energía. Y cuando algo se detiene, toda esa energía tiene que ir a algún lado: casi siempre a calor en los frenos, o a daños en un choque.',
     ),
   },
 };

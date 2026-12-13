@@ -27,10 +27,9 @@ const def: FixDef = {
     'The brake pedal feels soft, like stepping on a sponge. It sinks a long way before the car slows, and if I pump it twice it gets a bit firmer. My cousin says the pads are worn out. The parts shop says I need bigger discs.',
     'El pedal del freno se siente blando, como pisar una esponja. Se hunde mucho antes de que el auto frene, y si lo bombeo dos veces se pone un poco más firme. Mi primo dice que las pastillas están gastadas. En la tienda de repuestos me dicen que necesito discos más grandes.',
   ),
-  rule: 8,
-  ruleHow: l(
-    'When you’re stuck, ask someone who hasn’t been staring at it, and give them the symptoms, not your theory. Two theories have already been handed to you; a fresh pair of eyes isn’t anchored on either.',
-    'Cuando te atasques, pregunta a alguien que no haya estado mirándolo, y dale los síntomas, no tu teoría. Ya te regalaron dos teorías; unos ojos nuevos no están atados a ninguna.',
+  lesson: l(
+    'When you’re stuck, ask someone who hasn’t been staring at the problem, and describe what happens, not what you think the cause is. You had already been handed two theories; a fresh pair of eyes isn’t stuck on either of them.',
+    'Cuando te atasques, pregunta a alguien que no haya estado mirando el problema, y cuéntale qué pasa, no cuál crees que es la causa. Ya te habían dado dos teorías; unos ojos nuevos no están atados a ninguna.',
   ),
   system: l(
     'Your foot pushes a small piston in the master cylinder. That squeezes brake fluid through steel lines and rubber hoses to a bigger piston in each wheel’s caliper, which clamps the pads onto the disc. Brake fluid is a liquid: it barely squashes, so the pressure rises everywhere at once and the pedal feels firm after a short travel. A healthy car stops from 50 km/h in about 13 m.',
@@ -213,8 +212,8 @@ const def: FixDef = {
       extraEs.push('Los discos más grandes solo mejoran el apriete; nunca tocaron lo que se comía el empuje.');
     }
     return l(
-      `The fresh view asked for symptoms, not theories, and then asked what was last done to the brakes. The front-left hose had been replaced and nobody bled the system afterwards, so air got in. Brake fluid is a liquid: push it and the pressure rises everywhere at once, the same in every line (Law 7). Air is a gas: push it and it squashes first. Most of the pedal travel went into squeezing the bubble instead of the pads, so the brakes bit late and weakly: ${num(a.dist, 1)} m from 50 km/h. Bleeding pushed the air out: a firm pedal at a third of its travel, and ${num(b.dist, 1)} m. ${extraEn.join(' ')}`.trim(),
-      `La mirada nueva pidió síntomas, no teorías, y luego preguntó qué fue lo último que se le hizo a los frenos. Habían cambiado la manguera delantera izquierda y nadie purgó el sistema después, así que entró aire. El líquido de frenos es un líquido: lo empujas y la presión sube en todas partes a la vez, igual en cada tubo (Ley 7). El aire es un gas: lo empujas y primero se aplasta. Casi todo el recorrido del pedal se iba en apretar la burbuja en vez de las pastillas, así que los frenos mordían tarde y débil: ${num(a.dist, 1)} m desde 50 km/h. Purgar sacó el aire: pedal firme a un tercio del recorrido, y ${num(b.dist, 1)} m. ${extraEs.join(' ')}`.trim(),
+      `Rosa asked for symptoms, not theories, and then asked what was last done to the brakes. The front-left hose had been replaced and nobody bled the system afterwards, so air got in. Brake fluid is a liquid: push it and the pressure rises everywhere at once, the same in every line (Law 7). Air is a gas: push it and it squashes first. Most of the pedal travel went into squeezing the bubble instead of the pads, so the brakes bit late and weakly: ${num(a.dist, 1)} m from 50 km/h. Bleeding pushed the air out: a firm pedal at a third of its travel, and ${num(b.dist, 1)} m. ${extraEn.join(' ')}`.trim(),
+      `Rosa pidió síntomas, no teorías, y luego preguntó qué fue lo último que se le hizo a los frenos. Habían cambiado la manguera delantera izquierda y nadie purgó el sistema después, así que entró aire. El líquido de frenos es un líquido: lo empujas y la presión sube en todas partes a la vez, igual en cada tubo (Ley 7). El aire es un gas: lo empujas y primero se aplasta. Casi todo el recorrido del pedal se iba en apretar la burbuja en vez de las pastillas, así que los frenos mordían tarde y débil: ${num(a.dist, 1)} m desde 50 km/h. Purgar sacó el aire: pedal firme a un tercio del recorrido, y ${num(b.dist, 1)} m. ${extraEs.join(' ')}`.trim(),
     );
   },
   freshView: {
