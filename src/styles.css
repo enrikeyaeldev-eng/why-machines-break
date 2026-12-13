@@ -1905,3 +1905,13 @@ details.sys[open] > summary::after {
   top: 0;
   white-space: nowrap;
 }
+
+/* grouped controls inside .controls (mode switches) */
+.ctl-group {
+  display: grid;
+  gap: 12px;
+}
+.tag.orange {
+  color: #ffc39b;
+  border-color: rgba(255, 122, 26, 0.55);
+}

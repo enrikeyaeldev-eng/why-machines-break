@@ -62,6 +62,8 @@ export interface FixResult {
 export interface FixTest {
   id: string;
   label: L;
+  /** A measurement rather than a check of the fix: no "is it the one that failed?" nudge when it passes. */
+  probe?: boolean;
 }
 
 export interface FixScene {

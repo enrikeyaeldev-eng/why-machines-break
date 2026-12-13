@@ -104,6 +104,12 @@ export const LAWS: LawMeta[] = [
     machine: l('Ball bearing', 'Rodamiento de bolas'),
     fixMachine: l('Go-kart', 'Go-kart'),
     rule: 4,
+    load: {
+      content: () => import('./l6/content'),
+      play: () => import('./l6/play'),
+      fix: () => import('./l6/fix'),
+      hall: () => import('./l6/hall'),
+    },
   },
   {
     n: 7,

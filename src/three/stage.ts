@@ -41,6 +41,7 @@ export interface StageOpts {
 }
 
 const tmpV = new THREE.Vector3();
+const labelV = new THREE.Vector3();
 
 function shownInWorld(o: THREE.Object3D | null): boolean {
   while (o) {
@@ -350,7 +351,8 @@ export class Stage {
         lb.el.style.visibility = 'hidden';
         continue;
       }
-      const p = lb.pos().project(this.camera);
+      // project a copy: getters may hand back a vector they keep
+      const p = labelV.copy(lb.pos()).project(this.camera);
       if (p.z > 1 || p.z < -1) {
         lb.el.style.visibility = 'hidden';
         continue;

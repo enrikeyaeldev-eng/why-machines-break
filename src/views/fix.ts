@@ -376,7 +376,7 @@ export default async function fix(container: HTMLElement, meta: LawMeta) {
     setBusy(false);
     vibrate(r.pass ? 25 : 60);
     if (r.pass && testId === def.goal && changes > 0 && !solvedNow) win(r);
-    else if (r.pass && testId !== def.goal) toast(tr(l('That test passes… but is it the one that failed?', 'Esa prueba pasa… ¿pero es la que fallaba?')), 'info', 4000);
+    else if (r.pass && testId !== def.goal && !def.tests.find((x) => x.id === testId)?.probe) toast(tr(l('That test passes… but is it the one that failed?', 'Esa prueba pasa… ¿pero es la que fallaba?')), 'info', 4000);
   }
 
   function addLog(testId: string, change: string | null, hyp: string | null, r: FixResult) {
